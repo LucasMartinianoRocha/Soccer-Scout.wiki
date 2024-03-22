@@ -16,4 +16,3 @@ Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos mel
 
 
 ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/b4198aac-be29-48ea-80f6-3a106c734d17)
-![Canvas](https://docs.google.com/presentation/d/1D2jJTkKISsmtWYwpBUUx7BKoBksN8V_9/edit?usp=drive_link)
