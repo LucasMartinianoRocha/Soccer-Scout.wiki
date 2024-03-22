@@ -1,10 +1,10 @@
-# # # **Descrição do Projeto**
+# **Descrição do Projeto**
 
 O projeto Soccer Scout busca otimizar o recrutamento de atletas por meio de análises estatísticas. Com base em dados, ele auxilia times e técnicos a encontrar jogadores que atendam às necessidades específicas de cada posição, oferecendo uma abordagem eficiente e precisa na seleção de talentos. A utilização de dados estatísticos e de desempenho possibilita decisões mais estratégicas e embasadas, resultando em equipes mais competitivas.
 
-Área de domínio do projeto: Esportes
+**Área de domínio do projeto:** Esportes
 
-Justificativa: Acreditamos que é uma demanda que impacta diretamente o desempenho das equipes esportivas e pode proporcionar vantagens competitivas significativas. Pesquisa de reuso: Outros sistemas de software utilizados por clubes esportivos, que empregam métodos semelhantes aos que abordaremos neste projeto.
+**Justificativa:** Acreditamos que é uma demanda que impacta diretamente o desempenho das equipes esportivas e pode proporcionar vantagens competitivas significativas. Pesquisa de reuso: Outros sistemas de software utilizados por clubes esportivos, que empregam métodos semelhantes aos que abordaremos neste projeto.
 
 O sistema de recrutamento de jogadores de futebol, ou "Soccer Scout", engloba a análise de desempenho de atletas, o controle estatístico e a identificação de talentos. Pode-se compará-lo à busca por talentos em outras áreas, como a seleção de pessoal em empresas, onde as habilidades e características dos candidatos são avaliadas para atender às necessidades específicas da posição.
 
