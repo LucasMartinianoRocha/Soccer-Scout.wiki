@@ -6,3 +6,8 @@
 
 ## Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem
 
+Modelo AS IS
+
+![Diagrama AS IS](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/54309ff9-b3b4-4cda-9269-a8de5bab833c)
+
+
