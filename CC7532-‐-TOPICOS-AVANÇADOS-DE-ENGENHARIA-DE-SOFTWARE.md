@@ -1,4 +1,4 @@
-# Entrega 1 - Definição de Projeto
+## Entrega 1 - Definição de Projeto
 
 **Nome:** Soccer Scout
 
