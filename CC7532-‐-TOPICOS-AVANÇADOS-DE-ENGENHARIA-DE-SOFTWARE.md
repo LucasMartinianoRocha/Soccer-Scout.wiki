@@ -4,5 +4,5 @@
 
 **Descrição:** O projeto Soccer Scout busca otimizar o recrutamento de atletas por meio de análises estatísticas. Com base em dados, ele auxilia times e técnicos a encontrar jogadores que atendam às necessidades específicas de cada posição, oferecendo uma abordagem eficiente e precisa na seleção de talentos. A utilização de dados estatísticos e de desempenho possibilita decisões mais estratégicas e embasadas, resultando em equipes mais competitivas.
 
-# Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem
+## Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem
 
