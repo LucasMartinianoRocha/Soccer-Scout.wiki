@@ -12,6 +12,17 @@
 
 **Melhorias do Modelo AS IS**
 
-Modelo do Processo TO BE
+* Eficiência na identificação de talentos;
+* Precisão na seleção de jogadores;
+* Decisões mais estratégicas e embasadas;
+* Equipes mais competitivas;
+* Automatização da coleta de dados;
+* Análise preditiva de desempenho;
+* Integração de plataformas e ferramentas;
+* Padronização de relatórios e avaliações;
+* Treinamento em análise de dados para olheiros e técnicos;
+* Aprimoramento contínuo dos algoritmos e modelos de análise.
+
+**Modelo do Processo TO BE**
 
 
