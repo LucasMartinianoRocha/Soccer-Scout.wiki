@@ -10,7 +10,8 @@
 
 **Modelo do Processo AS IS**
 
-![Diagrama AS IS](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/54309ff9-b3b4-4cda-9269-a8de5bab833c)
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c410dea2-208d-4fb8-b31e-801c7e677e4a)
+
 
 **Melhorias do Modelo AS IS**
 
