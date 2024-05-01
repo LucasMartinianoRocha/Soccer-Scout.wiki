@@ -13,7 +13,7 @@
 ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c410dea2-208d-4fb8-b31e-801c7e677e4a)
 
 
-**Melhorias do Modelo AS IS**
+**2 - Modelo do Processo TO BE**
 
 * Eficiência na identificação de talentos;
 * Precisão na seleção de jogadores;
@@ -26,6 +26,6 @@
 * Treinamento em análise de dados para olheiros e técnicos;
 * Aprimoramento contínuo dos algoritmos e modelos de análise.
 
-**Modelo do Processo TO BE**
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e64dbf15-31e3-4b49-ab4f-b7f2497ce43d)
 
 
