@@ -8,12 +8,12 @@
 
 ## Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem
 
-**1 - Modelo do Processo AS IS**
+**1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c410dea2-208d-4fb8-b31e-801c7e677e4a)
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/5871db76-14f5-4a43-b948-74aab9194c83)
 
 
-**2 - Modelo do Processo TO BE**
+**2 - Defina as melhorias (mudanças do processo de negócio AS IS) e elabore o modelo de processo TO BE.**
 
 * Eficiência na identificação de talentos;
 * Precisão na seleção de jogadores;
@@ -27,5 +27,7 @@
 * Aprimoramento contínuo dos algoritmos e modelos de análise.
 
 ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e64dbf15-31e3-4b49-ab4f-b7f2497ce43d)
+
+**3 - Descreva cada uma das tarefas do modelo de processo TO BE, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.**
 
 
