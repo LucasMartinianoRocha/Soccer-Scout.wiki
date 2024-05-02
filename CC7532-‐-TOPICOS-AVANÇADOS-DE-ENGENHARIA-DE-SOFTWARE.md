@@ -44,4 +44,6 @@
 * **Sequência de atividades:** Irá buscar os perfis que mais se enquadrem nas características fornecidas;
 * **Dados de saída:** Lista de atletas recomendados dado a necessidade.
 
+**4 - A partir do modelo de processo To Be elabore o diagrama de casos de uso.**
+
 
