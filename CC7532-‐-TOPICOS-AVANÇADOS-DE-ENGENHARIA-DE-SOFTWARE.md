@@ -52,6 +52,7 @@
 
 **UC-15 Obter dados**
 > 1. Atores:
+> * Time de Futebol
 > 1. Pré-Condição:
 > 1. Fluxo Principal:
 > 1. Fluxo Alternativo:
