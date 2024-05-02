@@ -1,6 +1,6 @@
 ## Entrega 1 - Definição de Projeto
 
-> **Nome:** Soccer Scout
+**Nome:** Soccer Scout
 
 **Descrição:** O projeto Soccer Scout busca otimizar o recrutamento de atletas por meio de análises estatísticas. Com base em dados, ele auxilia times e técnicos a encontrar jogadores que atendam às necessidades específicas de cada posição, oferecendo uma abordagem eficiente e precisa na seleção de talentos. A utilização de dados estatísticos e de desempenho possibilita decisões mais estratégicas e embasadas, resultando em equipes mais competitivas.
 
@@ -51,11 +51,11 @@
 **5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo tobe e a descrição dos fluxos dos casos de uso.**
 
 **UC-15 Obter dados**
-> > 1. Atores:
-> > 1. Pré-Condição:
-> > 1. Fluxo Principal:
-> > 1. Fluxo Alternativo:
-> > 1. Pós-condição:
+> 1. Atores:
+> 1. Pré-Condição:
+> 1. Fluxo Principal:
+> 1. Fluxo Alternativo:
+> 1. Pós-condição:
 
 
 **UC-16 Gerar perfil dos jogadores**
