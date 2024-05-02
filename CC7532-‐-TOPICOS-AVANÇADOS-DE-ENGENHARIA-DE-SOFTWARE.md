@@ -59,13 +59,51 @@
 * Fluxo Alternativo:
 * Pós-condição:
 
-
 **UC-16 Gerar perfil dos jogadores**
-**UC-17 Pesquisar características necessárias**
-**UC-18 Definir wishlist**
-**UC-19 Prospectar atletas**
-**UC-20 Oferecer proposta**
-**UC-21 Oferecer contraproposta**
-**UC-22 Contratar**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
 
-***
+**UC-17 Pesquisar características necessárias**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
+
+**UC-18 Definir wishlist**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
+
+**UC-19 Prospectar atletas**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
+
+**UC-20 Oferecer proposta**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
+
+**UC-21 Oferecer contraproposta**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
+
+**UC-22 Contratar**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
