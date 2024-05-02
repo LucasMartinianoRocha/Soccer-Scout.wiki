@@ -40,7 +40,7 @@
 * **Dados de saída:** Perfil completo de cada atleta.
 
 **Pesquisar características necessárias**
-* **Dados de entrada:** Características físicas e habilidades necessárias
+* **Dados de entrada:** Características físicas e habilidades necessárias;
 * **Sequência de atividades:** Irá buscar os perfis que mais se enquadrem nas características fornecidas;
 * **Dados de saída:** Lista de atletas recomendados dado a necessidade.
 
