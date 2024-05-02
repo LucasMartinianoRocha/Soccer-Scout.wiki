@@ -48,3 +48,5 @@
 
 ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0de2a218-9aa0-4d6d-95df-faa68b02bfa2)
 
+**5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo tobe e a descrição dos fluxos dos casos de uso.**
+
