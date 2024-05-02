@@ -1,3 +1,5 @@
+
+***
 ## Entrega 1 - Definição de Projeto
 
 **Nome:** Soccer Scout
@@ -65,3 +67,5 @@
 **UC-20 Oferecer proposta**
 **UC-21 Oferecer contraproposta**
 **UC-22 Contratar**
+
+***
