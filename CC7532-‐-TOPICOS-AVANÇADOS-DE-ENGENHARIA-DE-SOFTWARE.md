@@ -53,21 +53,21 @@
 **5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo tobe e a descrição dos fluxos dos casos de uso.**
 
 **UC-15 Obter dados**
-* **Atores:**
+* **Atores:** Time de Futebol e Jogadore de Futebol
 * **Pré-Condição:**
 * **Fluxo Principal:**
 * **Fluxo Alternativo:**
 * **Pós-condição:**
 
 **UC-16 Gerar perfil dos jogadores**
-* **Atores:**
+* **Atores:** Time de Futebol e Jogadore de Futebol
 * **Pré-Condição:**
 * **Fluxo Principal:**
 * **Fluxo Alternativo:**
 * **Pós-condição:**
 
 **UC-17 Pesquisar características necessárias**
-* **Atores:**
+* **Atores:** Time de Futebol e Jogadore de Futebol
 * **Pré-Condição:**
 * **Fluxo Principal:**
 * **Fluxo Alternativo:**
