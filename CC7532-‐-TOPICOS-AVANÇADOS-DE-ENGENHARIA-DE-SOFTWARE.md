@@ -10,8 +10,7 @@
 
 **1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/5871db76-14f5-4a43-b948-74aab9194c83)
-
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/53487afd-3656-4d84-b677-e4c06955e3f3)
 
 **2 - Defina as melhorias (mudanças do processo de negócio AS IS) e elabore o modelo de processo TO BE.**
 
