@@ -53,11 +53,11 @@
 **5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo tobe e a descrição dos fluxos dos casos de uso.**
 
 **UC-15 Obter dados**
-> **1. Atores:**
-> **1. Pré-Condição:**
-> **1. Fluxo Principal:**
-> **1. Fluxo Alternativo:**
-> **1. Pós-condição:**
+* Atores:
+* Pré-Condição:
+* Fluxo Principal:
+* Fluxo Alternativo:
+* Pós-condição:
 
 
 **UC-16 Gerar perfil dos jogadores**
