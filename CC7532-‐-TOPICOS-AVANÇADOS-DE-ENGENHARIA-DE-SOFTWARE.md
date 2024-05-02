@@ -29,4 +29,19 @@
 
 **3 - Descreva cada uma das tarefas do modelo de processo TO BE, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.**
 
+**Obter Dados**
+**Dados de entrada:** Dados pessoais, características físicas e estatística dos jogos realizados pelo atleta;
+**Sequência de atividades:** Buscar, extrair e armazenar os dados de cada atleta;
+**Dados de saída:** Datalake com informações de cada atleta.
+
+**Gerar perfil dos jogadores**
+**Dados de entrada:** Datalake de informações públicas do atleta;
+**Sequência de atividades:** A partir dos dados do atleta irá montar o perfil jurídico, físico e estatístico dos atletas;
+**Dados de saída:** Perfil completo de cada atleta.
+
+**Pesquisar características necessárias**
+**Dados de entrada:** Características físicas e habilidades necessárias
+**Sequência de atividades:** Irá buscar os perfis que mais se enquadrem nas características fornecidas;
+**Dados de saída:** Lista de atletas recomendados dado a necessidade.
+
 
