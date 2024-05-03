@@ -1,6 +1,6 @@
 
 ***
-## Entrega 1 - Definição de Projeto
+## **Entrega 1 - Definição de Projeto**
 
 **Nome:** Soccer Scout
 
@@ -8,7 +8,7 @@
 
 **Justificativa:** O projeto Soccer Scout é fundamental para modernizar e aprimorar o recrutamento de atletas no futebol. Ele oferece uma abordagem mais inclusiva e criteriosa na identificação de talentos, permitindo que jogadores menos conhecidos em ligas menos renomadas sejam descobertos com base em suas estatísticas e estilo de jogo, e não apenas em sua visibilidade na mídia. Isso beneficia os times, especialmente os com orçamentos mais limitados, pois podem contratar jogadores talentosos a preços mais acessíveis. Além disso, a solução oferece oportunidades únicas para jogadores menos conhecidos, que terão a chance de provar seu valor em times maiores e mais reconhecidos. Assim, o Soccer Scout torna o processo de recrutamento mais justo, inclusivo e vantajoso para todos os envolvidos, contribuindo para o crescimento e a competitividade do esporte.
 
-## Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem
+## **Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem**
 
 ### **1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
 
@@ -140,3 +140,5 @@ Os algoritmos de IA utilizados para análise e geração de perfis dos jogadores
 
 **Gestão de Acessos:**
 O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que os times de futebol determinem diferentes níveis de permissão para os usuários, garantindo que apenas indivíduos autorizados possam acessar dados sensíveis e realizar ações específicas dentro do sistema. Isso inclui a capacidade de gerenciar perfis de usuário, definir papéis e responsabilidades, e controlar o acesso aos diferentes recursos e funcionalidades do sistema.
+
+## **Entrega 3 - Engenharia de Software Orientada a Serviço - Fase de Análise**
