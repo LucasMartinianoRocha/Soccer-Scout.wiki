@@ -105,3 +105,5 @@
 1. Se a pesquisa inicial não retornar resultados satisfatórios, o time de futebol pode ajustar os critérios de busca e realizar uma nova pesquisa no sistema Soccer Scout.
 * **Pós-condição:**
 1. O time de futebol conclui a pesquisa por características necessárias em um jogador utilizando o sistema Soccer Scout, selecionando um jogador que atenda aos requisitos específicos da equipe para recrutamento, escalação de equipe ou outras finalidades estratégicas.
+
+### **6 - Especifique os requistos não funcionais do seu produto de software.**
