@@ -142,3 +142,14 @@ Os algoritmos de IA utilizados para análise e geração de perfis dos jogadores
 O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que os times de futebol determinem diferentes níveis de permissão para os usuários, garantindo que apenas indivíduos autorizados possam acessar dados sensíveis e realizar ações específicas dentro do sistema. Isso inclui a capacidade de gerenciar perfis de usuário, definir papéis e responsabilidades, e controlar o acesso aos diferentes recursos e funcionalidades do sistema.
 
 ## **Entrega 3 - Engenharia de Software Orientada a Serviço - Fase de Análise**
+
+**1 - Identifique as operações candidatas a serviços a partir do modelo de processo To Be**
+
+
+
+
+
+**2 - Identifique as operações candidatas a serviços a partir da análise dos fluxos dos casos de uso**
+**3 - Análise as operações candidatas do modelo tobe e; dos fluxos dos casos de uso e defina as operações candidatas a serviço do projeto.**
+**4 - Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários**
+**5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
