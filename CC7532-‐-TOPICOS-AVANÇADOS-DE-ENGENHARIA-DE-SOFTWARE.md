@@ -54,9 +54,7 @@
 
 **UC-15 Obter dados**
 * **Atores:** Time de Futebol e Jogador de Futebol
-* **Pré-Condição:** 
-* O jogador de futebol está ativo em competições ou partidas onde seus dados estatísticos podem ser registrados.
-* O sistema Soccer Scout possui acesso às fontes de dados relevantes, como registros de jogos, estatísticas de desempenho e outros dados pertinentes.
+* **Pré-Condição:** **[1]** O jogador de futebol está ativo em competições ou partidas onde seus dados estatísticos podem ser registrados. **[2]** O sistema Soccer Scout possui acesso às fontes de dados relevantes, como registros de jogos, estatísticas de desempenho e outros dados pertinentes.
 * **Fluxo Principal:** O sistema Soccer Scout inicia o processo de obtenção de dados estatísticos de um jogador de futebol. O sistema Soccer Scout acessa as fontes de dados disponíveis, que podem incluir registros de partidas, estatísticas de desempenho, análises de movimento, entre outros. O sistema Soccer Scout coleta e compila os dados relevantes do jogador, incluindo estatísticas de gols, assistências, passes completos, interceptações, quilometragem percorrida, entre outros indicadores de desempenho. O sistema Soccer Scout utiliza algoritmos de IA generativa para analisar e interpretar os dados coletados, identificando padrões de desempenho, pontos fortes e áreas de melhoria do jogador. Com base na análise dos dados, o sistema Soccer Scout monta um perfil detalhado do jogador, destacando suas habilidades técnicas, táticas e físicas, bem como seu estilo de jogo e características individuais.
 * **Fluxo Alternativo:** Se o jogador de futebol não estiver ativo em competições ou não houver dados estatísticos disponíveis, o sistema Soccer Scout notifica o usuário (time de futebol) sobre a falta de informações e sugere aguardar até que novos dados estejam disponíveis.
 * **Pós-condição:** O sistema Soccer Scout gera com sucesso um perfil completo e detalhado do jogador de futebol, baseado em análises estatísticas e dados de desempenho, pronto para ser utilizado pelo time de futebol no processo de recrutamento e tomada de decisões estratégicas.
