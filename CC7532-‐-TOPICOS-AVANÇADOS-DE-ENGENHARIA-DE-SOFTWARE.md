@@ -145,11 +145,23 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **1 - Identifique as operações candidatas a serviços a partir do modelo de processo To Be**
 
-
+1. **Cadastro de Jogadores:** Permitir que os clubes cadastrem novos jogadores no sistema, inserindo detalhes como nome, idade, posição em campo, etc.
+1. **Atualização de Perfil:** Possibilitar a atualização dos detalhes físicos do jogador, detalhes sobre o time em que ele está, salário, data de término do contrato atual, etc.
+1. **Registro de Estatísticas:** Permitir o registro das estatísticas dos jogos em que o jogador participou, como gols marcados, assistências, cartões amarelos/vermelhos recebidos, etc.
+1. **Análise de Desempenho:** Gerar relatórios ou gráficos com base nas estatísticas dos jogadores, destacando suas principais qualidades e defeitos, comparando seu desempenho em diferentes jogos ou períodos de tempo.
+1. **Gestão de Contratos:** Manter um registro dos contratos dos jogadores, incluindo a data de término do contrato atual e a possibilidade de atualização desses dados.
+1. **Busca e Visualização de Jogadores:** Permitir a busca e visualização dos perfis dos jogadores com base em diferentes critérios, como nome, posição, time, etc.
+1. ****Notificações e Alertas:**** Enviar notificações sobre eventos importantes relacionados aos jogadores, como o término do contrato, mudança de time, etc.
+1. **Integração com Outros Sistemas:** Possibilitar a integração com sistemas de gestão de times ou ligas, para obter informações atualizadas sobre os jogadores e os times em que estão.
+1. **Suporte ao Cliente:** Oferecer suporte técnico aos usuários do software, ajudando a resolver problemas e responder a dúvidas sobre o funcionamento do sistema.
+1. **Segurança e Privacidade:** Garantir a segurança e privacidade dos dados dos jogadores, implementando medidas de proteção contra acesso não autorizado e vazamento de informações confidenciais.
 
 
 
 **2 - Identifique as operações candidatas a serviços a partir da análise dos fluxos dos casos de uso**
+
 **3 - Análise as operações candidatas do modelo tobe e; dos fluxos dos casos de uso e defina as operações candidatas a serviço do projeto.**
+
 **4 - Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários**
+
 **5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
