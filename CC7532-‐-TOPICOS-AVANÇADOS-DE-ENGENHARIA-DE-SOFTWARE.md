@@ -106,4 +106,37 @@
 * **Pós-condição:**
 1. O time de futebol conclui a pesquisa por características necessárias em um jogador utilizando o sistema Soccer Scout, selecionando um jogador que atenda aos requisitos específicos da equipe para recrutamento, escalação de equipe ou outras finalidades estratégicas.
 
-### **6 - Especifique os requistos não funcionais do seu produto de software.**
+### **6 - Especifique os requisitos não funcionais do seu produto de software.**
+
+**Desempenho:**
+O sistema deve ser capaz de lidar com grandes volumes de dados de forma eficiente, garantindo tempos de resposta rápidos durante a pesquisa e geração de perfis dos jogadores.
+
+**Confiabilidade:**
+O sistema deve ser confiável e disponível, minimizando o tempo de inatividade e garantindo a integridade dos dados mesmo em situações de alta demanda.
+
+**Segurança:**
+O acesso aos dados dos jogadores e perfis gerados deve ser protegido por medidas de segurança robustas, garantindo a confidencialidade e integridade das informações.
+
+**Escalabilidade:**
+O sistema deve ser capaz de escalar horizontalmente para lidar com um aumento no número de usuários e no volume de dados sem comprometer o desempenho.
+
+**Usabilidade:**
+A interface do usuário do sistema deve ser intuitiva e de fácil utilização, permitindo que os usuários do time de futebol realizem pesquisas e visualizem os perfis dos jogadores de forma eficiente, mesmo sem experiência técnica avançada.
+
+**Adaptabilidade:**
+O sistema deve ser adaptável a diferentes contextos e requisitos dos times de futebol, permitindo a personalização de critérios de pesquisa e perfis de jogadores conforme as necessidades específicas de cada equipe.
+
+**Compatibilidade:**
+O sistema deve ser compatível com uma variedade de dispositivos e plataformas, incluindo computadores, tablets e smartphones, garantindo uma experiência consistente em diferentes ambientes de uso.
+
+**Manutenibilidade:**
+O código-fonte e a arquitetura do sistema devem ser bem documentados e modularizados, facilitando a manutenção e atualização do software ao longo do tempo.
+
+**Legalidade e Ética:**
+O sistema deve estar em conformidade com as leis e regulamentações de proteção de dados, garantindo o uso ético e legal das informações dos jogadores e dos dados estatísticos.
+
+**Performance de IA:**
+Os algoritmos de IA utilizados para análise e geração de perfis dos jogadores devem ser eficientes e precisos, garantindo resultados de alta qualidade e relevância para os times de futebol.
+
+**Gestão de Acessos:**
+O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que os times de futebol determinem diferentes níveis de permissão para os usuários, garantindo que apenas indivíduos autorizados possam acessar dados sensíveis e realizar ações específicas dentro do sistema. Isso inclui a capacidade de gerenciar perfis de usuário, definir papéis e responsabilidades, e controlar o acesso aos diferentes recursos e funcionalidades do sistema.
