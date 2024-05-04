@@ -173,46 +173,57 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 1. **Segurança e Privacidade:** Serviço responsável por garantir a segurança e privacidade dos dados dos jogadores, implementando medidas de proteção contra acesso não autorizado e vazamento de informações confidenciais
 
 **4 - Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários**
+
 **Autenticação de Usuário:**
 * Entidade: Usuário
 * Tarefa: Autenticar usuário
 * Utilitários: Verificar credenciais, gerar token de autenticação
+
 **Cadastro de Jogadores:**
 * Entidade: Jogador
 * Tarefa: Cadastrar jogador
 * Utilitários: Validar dados do jogador, inserir jogador no sistema
+
 **Atualização de Perfil:**
 * Entidade: Jogador
 * Tarefa: Atualizar perfil do jogador
 * Utilitários: Validar dados atualizados, atualizar informações no sistema
+
 **Registro de Estatísticas:**
 * Entidade: Jogador, Estatísticas
 * Tarefa: Registrar estatísticas de jogo
 * Utilitários: Validar dados estatísticos, inserir estatísticas no sistema
+
 **Análise de Desempenho:**
 * Entidade: Jogador, Estatísticas
 * Tarefa: Gerar relatório de desempenho
 * Utilitários: Analisar estatísticas, criar relatório
+
 **Gestão de Contratos:**
 * Entidade: Jogador, Contrato
 * Tarefa: Gerenciar contrato do jogador
 * Utilitários: Validar dados do contrato, atualizar informações no sistema
+
 **Busca e Visualização de Jogadores:**
 * Entidade: Jogador
 * Tarefa: Buscar jogador, Visualizar perfil do jogador
 * Utilitários: Filtrar jogadores, apresentar perfil do jogador
+
 **Notificações e Alertas:**
 * Entidade: Usuário
 * Tarefa: Enviar notificações e alertas
 * Utilitários: Enviar mensagens, gerar alertas
+
 **Integração com Outros Sistemas:**
 * Entidade: Sistema externo
 * Tarefa: Integrar com sistema externo
 * Utilitários: Estabelecer conexão, trocar informações
+
 **Suporte ao Cliente**:
 * Entidade: Usuário
 * Tarefa: Prestar suporte técnico
 * Utilitários: Responder dúvidas, solucionar problemas
+
 **Segurança e Privacidade:**
 * Entidade: Dados do jogador
 * Tarefa: Garantir segurança e privacidade
@@ -220,35 +231,35 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
 
-**Autenticação de Usuário:**
+**1 - Autenticação de Usuário:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, pois é uma parte essencial do sistema e precisa se integrar bem com as demais funcionalidades.
 
-**Cadastro de Jogadores:**
+**2 - Cadastro de Jogadores:**
 * **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois o cadastro de jogadores é uma funcionalidade específica do sistema.
 
-**Atualização de Perfil:**
+**3 - Atualização de Perfil:**
 * **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a atualização de perfil precisa se integrar bem com as demais funcionalidades do sistema.
 
-**Registro de Estatísticas:**
+**4 - Registro de Estatísticas:**
 * **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de gráficos, como o Chart.js, para facilitar a apresentação das estatísticas.
 
-**Análise de Desempenho:**
+**5 - Análise de Desempenho:**
 * **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a análise de desempenho precisa ser personalizada de acordo com as necessidades do sistema.
 
-**Gestão de Contratos:**
+**6 - Gestão de Contratos:**
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de gestão de documentos, como o DocuSign, para auxiliar na assinatura e gerenciamento de contratos, desde que haja integração adequada com o sistema.
 
-**Busca e Visualização de Jogadores:**
+**7 - Busca e Visualização de Jogadores:**
 * **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de busca, como o Algolia, para facilitar a implementação da busca de jogadores.
 
-**Notificações e Alertas:**
+**8 - Notificações e Alertas:**
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de notificações push, como o Firebase Cloud Messaging, para enviar notificações para os usuários.
 
-**Integração com Outros Sistemas:**
+**9 - Integração com Outros Sistemas:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, dependendo da complexidade das integrações necessárias.
 
-**Suporte ao Cliente:**
+**10 - Suporte ao Cliente:**
 * **Reuso de terceiros:** Pode-se considerar o uso de plataformas de suporte ao cliente, como o Zendesk, para facilitar o atendimento aos usuários.
 
-**Segurança e Privacidade:**
+**11 - Segurança e Privacidade:**
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de segurança, como o AWS Shield, para proteção contra ataques DDoS, e serviços de criptografia, como o AWS KMS, para garantir a segurança dos dados.
