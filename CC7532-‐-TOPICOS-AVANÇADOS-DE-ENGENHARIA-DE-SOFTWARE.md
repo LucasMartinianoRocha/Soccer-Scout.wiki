@@ -53,7 +53,46 @@
 ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0fb7d182-e317-4983-bde0-1505b39634c4)
 
 
-**5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo tobe e a descrição dos fluxos dos casos de uso.**
+**5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo TO BE e a descrição dos fluxos dos casos de uso.**
+
+**UC-01 Realizar login**
+* **Atores:** 
+1. Time de Futebol
+* **Pré-Condição:** 
+1. O login deve ser realizado por um funcionário do time de futebol.
+* **Fluxo Principal:** 
+1. O funcionário do time de futebol acessa o sistema e digita o seu login e senha e acessa a página inicial do sistema.
+* **Fluxo Alternativo:** 
+1. Se o funcionário do time de futebol não estiver cadastrado deve realizar o cadastro.
+* **Pós-condição:**
+1. O sistema funcionário acessa a página inicial do sistema Soccer Scout.
+
+**UC-02 Procurar atleta com suas palavras**
+* **Atores:** 
+1. Time de Futebol
+* **Pré-Condição:** 
+1. Deve estar logado no sistema.
+* **Fluxo Principal:** 
+1. O funcionário do time de futebol digita no campo de busca as características que deseja em um atleta e clica no botão de pesquisar.
+* **Fluxo Alternativo:** 
+1. O funcionário do time de futebol pode pesquisar com filtros pré-definidos pelo sistema, caso não tenha características específicas em mente.
+* **Pós-condição:**
+1. O sistema apresenta os jogadores que possuem as características pesquisadas.
+
+**UC-03 Escolher atleta**
+* **Atores:** 
+1. Time de Futebol
+* **Pré-Condição:** 
+1. Deve ter realizado a pesquisa das características do atleta.
+* **Fluxo Principal:** 
+1. O funcionário do time de futebol digita no campo de busca as características que deseja em um atleta e clica no botão de pesquisar.
+* **Fluxo Alternativo:** 
+1. O funcionário do time de futebol pode pesquisar com filtros pré-definidos pelo sistema, caso não tenha características específicas em mente.
+* **Pós-condição:**
+1. O sistema apresenta os jogadores que possuem as características pesquisadas.
+
+
+
 
 **UC-15 Obter dados**
 * **Atores:** 
