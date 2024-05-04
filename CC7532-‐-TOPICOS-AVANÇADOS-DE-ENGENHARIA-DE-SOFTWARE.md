@@ -263,3 +263,5 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **11 - Segurança e Privacidade:**
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de segurança, como o AWS Shield, para proteção contra ataques DDoS, e serviços de criptografia, como o AWS KMS, para garantir a segurança dos dados.
+
+## Entrega 4 - Engenharia de Software Orientada a Serviço - Fase Design
