@@ -219,36 +219,36 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * Utilitários: Implementar medidas de segurança, proteger dados
 
 **5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
+
 **Autenticação de Usuário:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, pois é uma parte essencial do sistema e precisa se integrar bem com as demais funcionalidades.
-* **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas ou serviços de autenticação existentes, como o Firebase Authentication da Google, caso a integração seja adequada às necessidades do sistema.
+
 **Cadastro de Jogadores:**
 * **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois o cadastro de jogadores é uma funcionalidade específica do sistema.
-* **Reuso de terceiros:** Não é comum encontrar serviços prontos para cadastro de jogadores específicos para sistemas de scouting de futebol.
+
 **Atualização de Perfil:**
 * **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a atualização de perfil precisa se integrar bem com as demais funcionalidades do sistema.
-* **Reuso de terceiros:** Pode-se considerar o uso de frameworks de desenvolvimento web, como o Angular ou React, para facilitar a construção da interface de atualização de perfil.
+
 **Registro de Estatísticas:**
-* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois o registro de estatísticas é uma funcionalidade específica do sistema.
 * **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de gráficos, como o Chart.js, para facilitar a apresentação das estatísticas.
+
 **Análise de Desempenho:**
 * **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a análise de desempenho precisa ser personalizada de acordo com as necessidades do sistema.
-* **Reuso de terceiros:** Pode-se considerar o uso de ferramentas de análise de dados, como o Google Analytics, para auxiliar na análise do desempenho do sistema em si, mas não diretamente relacionado aos jogadores.
+
 **Gestão de Contratos:**
-* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois a gestão de contratos é uma funcionalidade específica do sistema.
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de gestão de documentos, como o DocuSign, para auxiliar na assinatura e gerenciamento de contratos, desde que haja integração adequada com o sistema.
+
 **Busca e Visualização de Jogadores:**
-* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois a busca e visualização de jogadores precisam se integrar bem com as demais funcionalidades do sistema.
 * **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de busca, como o Algolia, para facilitar a implementação da busca de jogadores.
+
 **Notificações e Alertas:**
-* **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois as notificações e alertas precisam ser personalizados de acordo com as necessidades do sistema.
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de notificações push, como o Firebase Cloud Messaging, para enviar notificações para os usuários.
+
 **Integração com Outros Sistemas:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, dependendo da complexidade das integrações necessárias.
-* **Reuso de terceiros:** Pode-se considerar o uso de APIs de integração, como o Zapier, para facilitar a integração com outros sistemas.
+
 **Suporte ao Cliente:**
-* **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois o suporte ao cliente precisa se integrar bem com as demais funcionalidades do sistema.
 * **Reuso de terceiros:** Pode-se considerar o uso de plataformas de suporte ao cliente, como o Zendesk, para facilitar o atendimento aos usuários.
+
 **Segurança e Privacidade:**
-* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois a segurança e privacidade são aspectos críticos do sistema.
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de segurança, como o AWS Shield, para proteção contra ataques DDoS, e serviços de criptografia, como o AWS KMS, para garantir a segurança dos dados.
