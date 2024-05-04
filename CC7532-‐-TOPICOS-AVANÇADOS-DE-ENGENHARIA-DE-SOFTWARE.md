@@ -140,7 +140,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ## **Entrega 3 - Engenharia de Software Orientada a Serviço - Fase de Análise**
 
-**1 - Identifique as operações candidatas a serviços a partir do modelo de processo To Be**
+**1 - Identifique as operações candidatas a serviços a partir do modelo de processo TO BE**
 
 1. **Cadastro de Jogadores:** Permitir que os clubes cadastrem novos jogadores no sistema, inserindo detalhes como nome, idade, posição em campo, etc.
 1. **Atualização de Perfil:** Possibilitar a atualização dos detalhes físicos do jogador, detalhes sobre o time em que ele está, salário, data de término do contrato atual, etc.
@@ -153,12 +153,102 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 1. **Suporte ao Cliente:** Oferecer suporte técnico aos usuários do software, ajudando a resolver problemas e responder a dúvidas sobre o funcionamento do sistema.
 1. **Segurança e Privacidade:** Garantir a segurança e privacidade dos dados dos jogadores, implementando medidas de proteção contra acesso não autorizado e vazamento de informações confidenciais.
 
-
-
 **2 - Identifique as operações candidatas a serviços a partir da análise dos fluxos dos casos de uso**
+1. Autenticação de usuário.
+1. Busca de jogadores com base em características.
+1. Visualização detalhada de informações de um jogador.
+1. Análise de dados de um jogador específico.
 
-**3 - Análise as operações candidatas do modelo tobe e; dos fluxos dos casos de uso e defina as operações candidatas a serviço do projeto.**
+**3 - Análise as operações candidatas do modelo TO BE e; dos fluxos dos casos de uso e defina as operações candidatas a serviço do projeto.**
+1. **Autenticação de Usuário:** Serviço responsável por autenticar os usuários que acessam o sistema, permitindo apenas o acesso de usuários autorizados.
+1. **Cadastro de Jogadores:** Serviço que permite aos clubes cadastrar novos jogadores no sistema, inserindo detalhes como nome, idade, posição em campo, etc.
+1. **Atualização de Perfil:** Serviço que possibilita a atualização dos detalhes físicos do jogador, detalhes sobre o time em que ele está, salário, data de término do contrato atual, etc.
+1. **Registro de Estatísticas:** Serviço que permite o registro das estatísticas dos jogos em que o jogador participou, como gols marcados, assistências, cartões amarelos/vermelhos recebidos, etc.
+1. **Análise de Desempenho:** Serviço responsável por gerar relatórios ou gráficos com base nas estatísticas dos jogadores, destacando suas principais qualidades e defeitos, comparando seu desempenho em diferentes jogos ou períodos de tempo.
+1. **Gestão de Contratos:** Serviço que mantém um registro dos contratos dos jogadores, incluindo a data de término do contrato atual e a possibilidade de atualização desses dados.
+1. **Busca e Visualização de Jogadores:** Serviço que permite a busca e visualização dos perfis dos jogadores com base em diferentes critérios, como nome, posição, time, etc.
+1. **Notificações e Alertas:** Serviço responsável por enviar notificações sobre eventos importantes relacionados aos jogadores, como o término do contrato, mudança de time, etc.
+1. **Integração com Outros Sistemas:** Serviço que possibilita a integração com sistemas de gestão de times ou ligas, para obter informações atualizadas sobre os jogadores e os times em que estão.
+1. **Suporte ao Cliente:** Serviço que oferece suporte técnico aos usuários do software, ajudando a resolver problemas e responder a dúvidas sobre o funcionamento do sistema.
+1. **Segurança e Privacidade:** Serviço responsável por garantir a segurança e privacidade dos dados dos jogadores, implementando medidas de proteção contra acesso não autorizado e vazamento de informações confidenciais
 
 **4 - Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários**
+**Autenticação de Usuário:**
+* Entidade: Usuário
+* Tarefa: Autenticar usuário
+* Utilitários: Verificar credenciais, gerar token de autenticação
+**Cadastro de Jogadores:**
+* Entidade: Jogador
+* Tarefa: Cadastrar jogador
+* Utilitários: Validar dados do jogador, inserir jogador no sistema
+**Atualização de Perfil:**
+* Entidade: Jogador
+* Tarefa: Atualizar perfil do jogador
+* Utilitários: Validar dados atualizados, atualizar informações no sistema
+**Registro de Estatísticas:**
+* Entidade: Jogador, Estatísticas
+* Tarefa: Registrar estatísticas de jogo
+* Utilitários: Validar dados estatísticos, inserir estatísticas no sistema
+**Análise de Desempenho:**
+* Entidade: Jogador, Estatísticas
+* Tarefa: Gerar relatório de desempenho
+* Utilitários: Analisar estatísticas, criar relatório
+**Gestão de Contratos:**
+* Entidade: Jogador, Contrato
+* Tarefa: Gerenciar contrato do jogador
+* Utilitários: Validar dados do contrato, atualizar informações no sistema
+**Busca e Visualização de Jogadores:**
+* Entidade: Jogador
+* Tarefa: Buscar jogador, Visualizar perfil do jogador
+* Utilitários: Filtrar jogadores, apresentar perfil do jogador
+**Notificações e Alertas:**
+* Entidade: Usuário
+* Tarefa: Enviar notificações e alertas
+* Utilitários: Enviar mensagens, gerar alertas
+**Integração com Outros Sistemas:**
+* Entidade: Sistema externo
+* Tarefa: Integrar com sistema externo
+* Utilitários: Estabelecer conexão, trocar informações
+**Suporte ao Cliente**:
+* Entidade: Usuário
+* Tarefa: Prestar suporte técnico
+* Utilitários: Responder dúvidas, solucionar problemas
+**Segurança e Privacidade:**
+* Entidade: Dados do jogador
+* Tarefa: Garantir segurança e privacidade
+* Utilitários: Implementar medidas de segurança, proteger dados
 
 **5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
+**Autenticação de Usuário:**
+* **Desenvolvimento próprio:** Pode ser desenvolvido internamente, pois é uma parte essencial do sistema e precisa se integrar bem com as demais funcionalidades.
+* **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas ou serviços de autenticação existentes, como o Firebase Authentication da Google, caso a integração seja adequada às necessidades do sistema.
+**Cadastro de Jogadores:**
+* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois o cadastro de jogadores é uma funcionalidade específica do sistema.
+* **Reuso de terceiros:** Não é comum encontrar serviços prontos para cadastro de jogadores específicos para sistemas de scouting de futebol.
+**Atualização de Perfil:**
+* **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a atualização de perfil precisa se integrar bem com as demais funcionalidades do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de frameworks de desenvolvimento web, como o Angular ou React, para facilitar a construção da interface de atualização de perfil.
+**Registro de Estatísticas:**
+* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois o registro de estatísticas é uma funcionalidade específica do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de gráficos, como o Chart.js, para facilitar a apresentação das estatísticas.
+**Análise de Desempenho:**
+* **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a análise de desempenho precisa ser personalizada de acordo com as necessidades do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de ferramentas de análise de dados, como o Google Analytics, para auxiliar na análise do desempenho do sistema em si, mas não diretamente relacionado aos jogadores.
+**Gestão de Contratos:**
+* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois a gestão de contratos é uma funcionalidade específica do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de serviços de gestão de documentos, como o DocuSign, para auxiliar na assinatura e gerenciamento de contratos, desde que haja integração adequada com o sistema.
+**Busca e Visualização de Jogadores:**
+* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois a busca e visualização de jogadores precisam se integrar bem com as demais funcionalidades do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de busca, como o Algolia, para facilitar a implementação da busca de jogadores.
+**Notificações e Alertas:**
+* **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois as notificações e alertas precisam ser personalizados de acordo com as necessidades do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de serviços de notificações push, como o Firebase Cloud Messaging, para enviar notificações para os usuários.
+**Integração com Outros Sistemas:**
+* **Desenvolvimento próprio:** Pode ser desenvolvido internamente, dependendo da complexidade das integrações necessárias.
+* **Reuso de terceiros:** Pode-se considerar o uso de APIs de integração, como o Zapier, para facilitar a integração com outros sistemas.
+**Suporte ao Cliente:**
+* **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois o suporte ao cliente precisa se integrar bem com as demais funcionalidades do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de plataformas de suporte ao cliente, como o Zendesk, para facilitar o atendimento aos usuários.
+**Segurança e Privacidade:**
+* **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois a segurança e privacidade são aspectos críticos do sistema.
+* **Reuso de terceiros:** Pode-se considerar o uso de serviços de segurança, como o AWS Shield, para proteção contra ataques DDoS, e serviços de criptografia, como o AWS KMS, para garantir a segurança dos dados.
