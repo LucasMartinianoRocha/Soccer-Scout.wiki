@@ -85,68 +85,23 @@
 * **Pré-Condição:** 
 1. Deve ter realizado a pesquisa das características do atleta.
 * **Fluxo Principal:** 
-1. O funcionário do time de futebol digita no campo de busca as características que deseja em um atleta e clica no botão de pesquisar.
+1. O funcionário do time de futebol clica em um dos jogadores que apareceram como resultado da busca para visualizar os detalhese os dados deste jogador.
 * **Fluxo Alternativo:** 
-1. O funcionário do time de futebol pode pesquisar com filtros pré-definidos pelo sistema, caso não tenha características específicas em mente.
+1. O funcionário do time de futebol pode passar o mouse em cima da foto ou nome dos atletas que aparecerem como resultado da busca para visualização prévia de alguns dados.
 * **Pós-condição:**
-1. O sistema apresenta os jogadores que possuem as características pesquisadas.
+1. O sistema apresenta a lista de jogadores com as características fornecidas pelo funcionário do time de futebol.
 
-
-
-
-**UC-15 Obter dados**
+**UC-04 Analisar informações**
 * **Atores:** 
 1. Time de Futebol
-1. Jogador de Futebol
 * **Pré-Condição:** 
-1. O jogador de futebol está ativo em competições ou partidas onde seus dados estatísticos podem ser registrados. 
-1. O sistema Soccer Scout possui acesso às fontes de dados relevantes, como registros de jogos, estatísticas de desempenho e outros dados pertinentes.
+1. Deve ter escolhido um jogador que apareceu a partir da pesquisa das características do atleta.
 * **Fluxo Principal:** 
-1. O sistema Soccer Scout inicia o processo de obtenção de dados estatísticos de um jogador de futebol. 
-1. O sistema Soccer Scout acessa as fontes de dados disponíveis, que podem incluir registros de partidas, estatísticas de desempenho, análises de movimento, entre outros. 
-1. O sistema Soccer Scout coleta e compila os dados relevantes do jogador, incluindo estatísticas de gols, assistências, passes completos, interceptações, quilometragem percorrida, entre outros indicadores de desempenho. 
+1. O funcionário do time já na página de um atleta específico vai analisar os dados que o sistema apresenta sobre o atleta para entender se faz sentido com as necessidades do time de futebol.
 * **Fluxo Alternativo:** 
-1. Se o jogador de futebol não estiver ativo em competições ou não houver dados estatísticos disponíveis, o sistema Soccer Scout notifica o usuário (time de futebol) sobre a falta de informações e sugere aguardar até que novos dados estejam disponíveis.
-* **Pós-condição:** 
-1. O sistema Soccer Scout gera com sucesso um banco de dados completo completo e detalhado com dados do jogador de futebol, pronto para ser utilizado pelo time de futebol no processo de geração de perfil dos jogadores para recrutamento e tomada de decisões estratégicas.
-
-**UC-16 Gerar perfil dos jogadores**
-* **Atores:** 
-1. Time de Futebol
-1. Jogador de Futebol
-* **Pré-Condição:**
-1. O sistema Soccer Scout possui acesso aos dados estatísticos relevantes de cada jogador de futebol.
-* **Fluxo Principal:**
-1. O sistema Soccer Scout inicia o processo de geração de perfil dos jogadores de futebol.
-1. O sistema Soccer Scout seleciona o jogador para o qual deseja gerar o perfil, com base nos dados estatísticos disponíveis.
-1. Utilizando os algoritmos de IA generativa, o sistema Soccer Scout analisa os dados estatísticos do jogador, incluindo suas performances em jogos, estatísticas de desempenho e outras métricas relevantes.
-1. O sistema Soccer Scout interpreta os dados e identifica padrões de desempenho, pontos fortes, fraquezas e características individuais do jogador.
-1. Com base na análise dos dados, o sistema Soccer Scout gera um perfil detalhado do jogador, destacando suas habilidades técnicas, táticas e físicas, bem como seu estilo de jogo específico e possíveis áreas de desenvolvimento.
-1. O perfil gerado é disponibilizado para o time de futebol, que pode acessá-lo para avaliar o jogador e tomar decisões relacionadas a recrutamento, escalação de equipe e estratégias de jogo.
-* **Fluxo Alternativo:**
-1. Se ocorrer algum erro durante a geração do perfil devido a dados inconsistentes ou incompletos, o sistema Soccer Scout notifica o time de futebol e solicita revisão ou atualização dos dados antes de continuar com o processo.
+1. O funcionário do time de futebol pode voltar para tela inicial e realizar uma nova pesquisa de característsiasdo jogador.
 * **Pós-condição:**
-1. O sistema Soccer Scout conclui com sucesso a geração do perfil do jogador de futebol, fornecendo ao time de futebol informações detalhadas e úteis para avaliação e tomada de decisões estratégicas.
-
-**UC-17 Pesquisar características necessárias**
-* **Atores:**
-1. Time de Futebol
-1. Jogador de Futebol
-* **Pré-Condição:**
-1. O sistema Soccer Scout possui os dados estatísticos de todos os jogadores disponíveis.
-1. O perfil de cada jogador já foi gerado pelo sistema Soccer Scout.
-* **Fluxo Principal:**
-1. O time de futebol acessa o sistema Soccer Scout e inicia o processo de pesquisa por características necessárias em um jogador.
-1. O time de futebol especifica as características desejadas em um jogador, como posição em campo, habilidades técnicas, estilo de jogo, idade, histórico de lesões, entre outros critérios relevantes.
-1. O sistema Soccer Scout utiliza algoritmos de busca e filtragem para encontrar jogadores que correspondam às características especificadas pelo time de futebol.
-1. Com base nos critérios de pesquisa fornecidos, o sistema Soccer Scout lista os jogadores que atendem aos requisitos do time de futebol.
-1. O time de futebol revisa a lista de jogadores e examina os perfis detalhados gerados pelo sistema Soccer Scout para cada jogador.
-1. Com base nas informações fornecidas nos perfis, o time de futebol avalia os jogadores e identifica aqueles que melhor se encaixam nas necessidades e estratégias da equipe.
-1. O time de futebol seleciona o jogador mais adequado com base na pesquisa realizada no sistema Soccer Scout.
-* **Fluxo Alternativo:**
-1. Se a pesquisa inicial não retornar resultados satisfatórios, o time de futebol pode ajustar os critérios de busca e realizar uma nova pesquisa no sistema Soccer Scout.
-* **Pós-condição:**
-1. O time de futebol conclui a pesquisa por características necessárias em um jogador utilizando o sistema Soccer Scout, selecionando um jogador que atenda aos requisitos específicos da equipe para recrutamento, escalação de equipe ou outras finalidades estratégicas.
+1. O sistema apresenta as características físicas, estatísticas, habilidades e dados do jogador.
 
 **6 - Especifique os requisitos não funcionais do seu produto de software.**
 
