@@ -10,11 +10,11 @@
 
 ## **Entrega 2 - Engenharia de Software Orientada a Serviço - Fase de Modelagem**
 
-**1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
+### **1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/fa8c7702-07c2-49d2-ba8b-68b66ef8cd05)
 
-**2 - Defina as melhorias (mudanças do processo de negócio AS IS) e elabore o modelo de processo TO BE.**
+### **2 - Defina as melhorias (mudanças do processo de negócio AS IS) e elabore o modelo de processo TO BE.**
 
 * Eficiência na identificação de talentos;
 * Precisão na seleção de jogadores;
@@ -29,7 +29,7 @@
 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/4223a770-d2d0-4eeb-998b-3a841db443b8)
 
-**3 - Descreva cada uma das tarefas do modelo de processo TO BE, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.**
+### **3 - Descreva cada uma das tarefas do modelo de processo TO BE, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.**
 
 **Obter Dados**
 * **Dados de entrada:** Dados pessoais, características físicas e estatística dos jogos realizados pelo atleta;
@@ -46,12 +46,12 @@
 * **Sequência de atividades:** Irá buscar os perfis que mais se enquadrem nas características fornecidas;
 * **Dados de saída:** Lista de atletas recomendados dado a necessidade.
 
-**4 - A partir do modelo de processo To Be elabore o diagrama de casos de uso.**
+### **4 - A partir do modelo de processo To Be elabore o diagrama de casos de uso.**
 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0fb7d182-e317-4983-bde0-1505b39634c4)
 
 
-**5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo TO BE e a descrição dos fluxos dos casos de uso.**
+### **5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo TO BE e a descrição dos fluxos dos casos de uso.**
 
 **UC-01 Realizar login**
 * **Atores:** 
@@ -101,7 +101,7 @@
 * **Pós-condição:**
 1. O sistema apresenta as características físicas, estatísticas, habilidades e dados do jogador.
 
-**6 - Especifique os requisitos não funcionais do seu produto de software.**
+### **6 - Especifique os requisitos não funcionais do seu produto de software.**
 
 **Desempenho:**
 O sistema deve ser capaz de lidar com grandes volumes de dados de forma eficiente, garantindo tempos de resposta rápidos durante a pesquisa e geração de perfis dos jogadores.
@@ -138,7 +138,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ## **Entrega 3 - Engenharia de Software Orientada a Serviço - Fase de Análise**
 
-**1 - Identifique as operações candidatas a serviços a partir do modelo de processo TO BE**
+### **1 - Identifique as operações candidatas a serviços a partir do modelo de processo TO BE**
 
 1. **Cadastro de Jogadores:** Permitir que os clubes cadastrem novos jogadores no sistema, inserindo detalhes como nome, idade, posição em campo, etc.
 1. **Atualização de Perfil:** Possibilitar a atualização dos detalhes físicos do jogador, detalhes sobre o time em que ele está, salário, data de término do contrato atual, etc.
@@ -151,13 +151,13 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 1. **Suporte ao Cliente:** Oferecer suporte técnico aos usuários do software, ajudando a resolver problemas e responder a dúvidas sobre o funcionamento do sistema.
 1. **Segurança e Privacidade:** Garantir a segurança e privacidade dos dados dos jogadores, implementando medidas de proteção contra acesso não autorizado e vazamento de informações confidenciais.
 
-**2 - Identifique as operações candidatas a serviços a partir da análise dos fluxos dos casos de uso**
+### **2 - Identifique as operações candidatas a serviços a partir da análise dos fluxos dos casos de uso**
 1. Autenticação de usuário.
 1. Busca de jogadores com base em características.
 1. Visualização detalhada de informações de um jogador.
 1. Análise de dados de um jogador específico.
 
-**3 - Análise as operações candidatas do modelo TO BE e; dos fluxos dos casos de uso e defina as operações candidatas a serviço do projeto.**
+### **3 - Análise as operações candidatas do modelo TO BE e; dos fluxos dos casos de uso e defina as operações candidatas a serviço do projeto.**
 1. **Autenticação de Usuário:** Serviço responsável por autenticar os usuários que acessam o sistema, permitindo apenas o acesso de usuários autorizados.
 1. **Cadastro de Jogadores:** Serviço que permite aos clubes cadastrar novos jogadores no sistema, inserindo detalhes como nome, idade, posição em campo, etc.
 1. **Atualização de Perfil:** Serviço que possibilita a atualização dos detalhes físicos do jogador, detalhes sobre o time em que ele está, salário, data de término do contrato atual, etc.
@@ -170,7 +170,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 1. **Suporte ao Cliente:** Serviço que oferece suporte técnico aos usuários do software, ajudando a resolver problemas e responder a dúvidas sobre o funcionamento do sistema.
 1. **Segurança e Privacidade:** Serviço responsável por garantir a segurança e privacidade dos dados dos jogadores, implementando medidas de proteção contra acesso não autorizado e vazamento de informações confidenciais
 
-**4 - Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários**
+### **4 - Aplique as técnicas de análise das operações candidatas a serviço e defina os serviços candidatos do projeto: Entidade, Tarefa, Utilitários**
 
 **Autenticação de Usuário:**
 * Entidade: Usuário
@@ -227,7 +227,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * Tarefa: Garantir segurança e privacidade
 * Utilitários: Implementar medidas de segurança, proteger dados
 
-**5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
+### **5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
 
 **01 - Autenticação de Usuário:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, pois é uma parte essencial do sistema e precisa se integrar bem com as demais funcionalidades.
@@ -264,7 +264,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ## Entrega 4 - Engenharia de Software Orientada a Serviço - Fase Design
 
-**1 - Especificar os Esquemas de Mensagens dos serviços**
+### **1 - Especificar os Esquemas de Mensagens dos serviços**
 
 **01 - Autenticação de Usuário:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7814ae0c-cdbc-440e-ab10-3ef3a84ba08e)
@@ -299,7 +299,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 **11 - Segurança e Privacidade:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
 
-**2 - Especificar as Interfaces dos Serviços**
+### **2 - Especificar as Interfaces dos Serviços**
 
 01 - Autenticação de Usuário:
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/055fba93-e825-4871-8862-f8a8af91d3b9)
@@ -334,7 +334,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 11 - Segurança e Privacidade:
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e320fefd-1b4c-4bd1-8157-014f21e6d101)
 
-**3 - Especificar as Políticas e SLA's das Operações dos Serviços**
+### **3 - Especificar as Políticas e SLA's das Operações dos Serviços**
 
 **01 - Autenticação de Usuário:**
 * **Política:** A autenticação é realizada através de um processo seguro, utilizando criptografia para proteger as credenciais de login.
