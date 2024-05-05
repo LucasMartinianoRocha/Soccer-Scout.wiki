@@ -380,4 +380,4 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * **Política:** A segurança e privacidade dos dados dos jogadores devem ser prioridade, com medidas de proteção contra acesso não autorizado.
 * **SLA:** O serviço de segurança e privacidade deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 1 segundo para identificação e resolução de possíveis vulnerabilidades.
 
-### **4- Elaborar os diagramas UML (Classe) dos serviços**
+### **4 - Elaborar os diagramas UML (Classe) dos serviços**
