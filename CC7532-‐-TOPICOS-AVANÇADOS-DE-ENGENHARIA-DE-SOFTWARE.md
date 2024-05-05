@@ -382,4 +382,4 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **4 - Elaborar os diagramas UML (Classe) dos serviços**
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e89301e6-b3b3-4143-a2fa-4c69b2c89256)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e89301e6-b3b3-4143-a2fa-4c69b2c89256)
