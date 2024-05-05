@@ -12,7 +12,7 @@
 
 **1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1c0cd5b6-1deb-4374-893b-b5f9008bb540)
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/fa8c7702-07c2-49d2-ba8b-68b66ef8cd05)
 
 **2 - Defina as melhorias (mudanças do processo de negócio AS IS) e elabore o modelo de processo TO BE.**
 
@@ -27,7 +27,7 @@
 * Treinamento em análise de dados para olheiros e técnicos;
 * Aprimoramento contínuo dos algoritmos e modelos de análise.
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/562753e1-e462-431d-8ac8-b634f5af088e)
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/4223a770-d2d0-4eeb-998b-3a841db443b8)
 
 **3 - Descreva cada uma das tarefas do modelo de processo TO BE, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.**
 
