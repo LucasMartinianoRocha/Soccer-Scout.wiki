@@ -229,31 +229,31 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **5 - Realize uma análise de gaps identificando quais serviços serão desenvolvidos e quais poderão ser reusados (terceiros)**
 
-**1 - Autenticação de Usuário:**
+**01 - Autenticação de Usuário:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, pois é uma parte essencial do sistema e precisa se integrar bem com as demais funcionalidades.
 
-**2 - Cadastro de Jogadores:**
+**02 - Cadastro de Jogadores:**
 * **Desenvolvimento próprio:** É recomendado o desenvolvimento interno, pois o cadastro de jogadores é uma funcionalidade específica do sistema.
 
-**3 - Atualização de Perfil:**
+**03 - Atualização de Perfil:**
 * **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a atualização de perfil precisa se integrar bem com as demais funcionalidades do sistema.
 
-**4 - Registro de Estatísticas:**
+**04 - Registro de Estatísticas:**
 * **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de gráficos, como o Chart.js, para facilitar a apresentação das estatísticas.
 
-**5 - Análise de Desempenho:**
+**05 - Análise de Desempenho:**
 * **Desenvolvimento próprio:** Recomendado desenvolvimento interno, pois a análise de desempenho precisa ser personalizada de acordo com as necessidades do sistema.
 
-**6 - Gestão de Contratos:**
+**06 - Gestão de Contratos:**
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de gestão de documentos, como o DocuSign, para auxiliar na assinatura e gerenciamento de contratos, desde que haja integração adequada com o sistema.
 
-**7 - Busca e Visualização de Jogadores:**
+**07 - Busca e Visualização de Jogadores:**
 * **Reuso de terceiros:** Pode-se considerar o uso de bibliotecas de busca, como o Algolia, para facilitar a implementação da busca de jogadores.
 
-**8 - Notificações e Alertas:**
+**08 - Notificações e Alertas:**
 * **Reuso de terceiros:** Pode-se considerar o uso de serviços de notificações push, como o Firebase Cloud Messaging, para enviar notificações para os usuários.
 
-**9 - Integração com Outros Sistemas:**
+**09 - Integração com Outros Sistemas:**
 * **Desenvolvimento próprio:** Pode ser desenvolvido internamente, dependendo da complexidade das integrações necessárias.
 
 **10 - Suporte ao Cliente:**
