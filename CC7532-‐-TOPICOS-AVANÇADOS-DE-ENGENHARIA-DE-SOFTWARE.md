@@ -381,3 +381,5 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * **SLA:** O serviço de segurança e privacidade deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 1 segundo para identificação e resolução de possíveis vulnerabilidades.
 
 ### **4 - Elaborar os diagramas UML (Classe) dos serviços**
+
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e89301e6-b3b3-4143-a2fa-4c69b2c89256)
