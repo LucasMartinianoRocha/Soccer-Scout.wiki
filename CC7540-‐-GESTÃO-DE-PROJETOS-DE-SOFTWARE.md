@@ -44,6 +44,6 @@
 # **Entrega 4 - Relatório de Monitoramento e Controle do Projeto**
 
 ### **1 - Elaborar o relatório de monitoramento e controle do seu projeto até a data de hoje: 04/05.**
-### **2 - O relatório deverá levar em consideração a análise das variáveis discutidas em sala de aula. **
+### **2 - O relatório deverá levar em consideração a análise das variáveis discutidas em sala de aula.**
 ### **3 - Postar o relatório no moodle como documento word ou pdf.**
 
