@@ -336,5 +336,48 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **3 - Especificar as Políticas e SLA's das Operações dos Serviços**
 
+**Autenticação de Usuário:**
+* **Política:** A autenticação é realizada através de um processo seguro, utilizando criptografia para proteger as credenciais de login.
+* **SLA:** O serviço de autenticação deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 1 segundo.
+
+**Cadastro de Jogadores:**
+* **Política:** Os dados inseridos no cadastro de jogadores devem ser verificados quanto à validade e consistência.
+* **SLA:** O serviço de cadastro de jogadores deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+
+**Atualização de Perfil:**
+* **Política:** As atualizações no perfil dos jogadores devem ser refletidas de forma imediata no sistema.
+* **SLA:** O serviço de atualização de perfil deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+
+**Registro de Estatísticas:**
+* **Política:** As estatísticas dos jogos devem ser registradas de forma precisa e consistente.
+* **SLA:** O serviço de registro de estatísticas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+
+**Análise de Desempenho:**
+* **Política:** A análise de desempenho deve considerar diversos aspectos do jogo e do jogador para gerar insights úteis.
+* **SLA:** O serviço de análise de desempenho deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 10 segundos.
+
+**Gestão de Contratos:**
+* **Política:** A gestão de contratos deve manter um histórico detalhado dos contratos dos jogadores.
+* **SLA:** O serviço de gestão de contratos deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+
+**Busca e Visualização de Jogadores:**
+* **Política:** A busca deve ser flexível e permitir a visualização detalhada dos perfis dos jogadores.
+* **SLA:** O serviço de busca e visualização de jogadores deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+
+**Notificações e Alertas:**
+* **Política:** As notificações devem ser relevantes e oportunas para os eventos relacionados aos jogadores.
+* **SLA:** O serviço de notificações e alertas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+
+**Integração com Outros Sistemas:**
+* **Política:** A integração deve ser robusta e compatível com os sistemas existentes de gestão de times ou ligas.
+* **SLA:** O serviço de integração com outros sistemas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 10 segundos.
+
+**Suporte ao Cliente:**
+* **Política:** O suporte deve ser ágil e eficiente na resolução de problemas e dúvidas dos usuários.
+* **SLA:** O serviço de suporte ao cliente deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 minutos para problemas críticos e 1 hora para dúvidas gerais.
+
+**Segurança e Privacidade:**
+* **Política:** A segurança e privacidade dos dados dos jogadores devem ser prioridade, com medidas de proteção contra acesso não autorizado.
+* **SLA:** O serviço de segurança e privacidade deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 1 segundo para identificação e resolução de possíveis vulnerabilidades.
 
 **4- Elaborar os diagramas UML (Classe) dos serviços**
