@@ -301,6 +301,38 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **2 - Especificar as Interfaces dos Serviços**
 
+01 - Autenticação de Usuário:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/055fba93-e825-4871-8862-f8a8af91d3b9)
+
+02 - Cadastro de Jogadores:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/86219837-e4cd-4532-9694-fd85c654e559)
+
+03 - Atualização de Perfil:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e1d9d05d-5b3a-4eae-9361-3b0f7d9267b4)
+
+04 - Registro de Estatísticas:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/bd27fed0-fff1-45ca-884e-d15f51e4d9b5)
+
+05 - Análise de Desempenho:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/dbad5727-5775-46c0-a98a-1af6cf802c9e)
+
+06 - Gestão de Contratos:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f884e014-45c2-49eb-9c03-7dd60b867792)
+
+07 - Busca e Visualização de Jogadores:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e9275372-af2c-4d5a-b15f-04e98a043846)
+
+08 - Notificações e Alertas:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e93ccf95-3603-42de-9eca-3db34ca998af)
+
+09 - Integração com Outros Sistemas:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/55172f0a-841b-488b-957d-4c5ea0b9d327)
+
+10 - Suporte ao Cliente:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/bef7067c-d320-4527-8572-164afd76e8c3)
+
+11 - Segurança e Privacidade:
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e320fefd-1b4c-4bd1-8157-014f21e6d101)
 
 **3 - Especificar as Políticas e SLA's das Operações dos Serviços**
 
