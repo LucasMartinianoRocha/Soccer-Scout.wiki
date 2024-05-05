@@ -297,7 +297,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c91d1d08-0a79-4585-aa26-f4e8b9606948)
 
 1. **Segurança e Privacidade:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
 
 **2 - Especificar as Interfaces dos Serviços**
 
