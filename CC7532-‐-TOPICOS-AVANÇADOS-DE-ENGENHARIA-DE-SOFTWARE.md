@@ -12,7 +12,7 @@
 
 **1 - Analise o negócio do seu produto e elabore o modelo de processo AS IS.**
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/fa8c7702-07c2-49d2-ba8b-68b66ef8cd05)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/fa8c7702-07c2-49d2-ba8b-68b66ef8cd05)
 
 **2 - Defina as melhorias (mudanças do processo de negócio AS IS) e elabore o modelo de processo TO BE.**
 
@@ -27,7 +27,7 @@
 * Treinamento em análise de dados para olheiros e técnicos;
 * Aprimoramento contínuo dos algoritmos e modelos de análise.
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/4223a770-d2d0-4eeb-998b-3a841db443b8)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/4223a770-d2d0-4eeb-998b-3a841db443b8)
 
 **3 - Descreva cada uma das tarefas do modelo de processo TO BE, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.**
 
@@ -48,7 +48,7 @@
 
 **4 - A partir do modelo de processo To Be elabore o diagrama de casos de uso.**
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0fb7d182-e317-4983-bde0-1505b39634c4)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0fb7d182-e317-4983-bde0-1505b39634c4)
 
 
 **5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo TO BE e a descrição dos fluxos dos casos de uso.**
@@ -267,37 +267,37 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 **1 - Especificar os Esquemas de Mensagens dos serviços**
 
 1. **Autenticação de Usuário:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7814ae0c-cdbc-440e-ab10-3ef3a84ba08e)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7814ae0c-cdbc-440e-ab10-3ef3a84ba08e)
 
 1. **Cadastro de Jogadores:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/412d2fa3-fc48-4b59-8351-0e4a389bae5e)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/412d2fa3-fc48-4b59-8351-0e4a389bae5e)
 
 1. **Atualização de Perfil:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/72fbdc9c-8a8c-4c6c-b02a-2bc3c292c3b2)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/72fbdc9c-8a8c-4c6c-b02a-2bc3c292c3b2)
 
 1. **Registro de Estatísticas:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/42969511-e056-482d-8d6f-bfa0cacce3f7)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/42969511-e056-482d-8d6f-bfa0cacce3f7)
 
 1. **Análise de Desempenho:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7e74d7c7-9ae3-46fa-beb4-671530db9c26)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7e74d7c7-9ae3-46fa-beb4-671530db9c26)
 
 1. **Gestão de Contratos:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/92982fc4-9af7-42d6-ba22-3d3bfd3398ac)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/92982fc4-9af7-42d6-ba22-3d3bfd3398ac)
 
 1. **Busca e Visualização de Jogadores:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f699b978-6c14-4c99-b828-a77b6630c206)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f699b978-6c14-4c99-b828-a77b6630c206)
 
 1. **Notificações e Alertas:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e9216d7d-0f85-46bd-a29d-af45f5ceba43)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e9216d7d-0f85-46bd-a29d-af45f5ceba43)
 
 1. **Integração com Outros Sistemas:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f94d6836-4099-4db2-9bb9-653f15d027a2)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f94d6836-4099-4db2-9bb9-653f15d027a2)
 
 1. **Suporte ao Cliente:**
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c91d1d08-0a79-4585-aa26-f4e8b9606948)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c91d1d08-0a79-4585-aa26-f4e8b9606948)
 
 1. **Segurança e Privacidade:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
+> > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
 
 **2 - Especificar as Interfaces dos Serviços**
 
