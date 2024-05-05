@@ -266,38 +266,38 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **1 - Especificar os Esquemas de Mensagens dos serviços**
 
-1. **Autenticação de Usuário:**
+**01 - Autenticação de Usuário:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7814ae0c-cdbc-440e-ab10-3ef3a84ba08e)
 
-1. **Cadastro de Jogadores:**
+**02 - Cadastro de Jogadores:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/412d2fa3-fc48-4b59-8351-0e4a389bae5e)
 
-1. **Atualização de Perfil:**
+**03 - Atualização de Perfil:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/72fbdc9c-8a8c-4c6c-b02a-2bc3c292c3b2)
 
-1. **Registro de Estatísticas:**
+**04 - Registro de Estatísticas:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/42969511-e056-482d-8d6f-bfa0cacce3f7)
 
-1. **Análise de Desempenho:**
+**05 - Análise de Desempenho:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7e74d7c7-9ae3-46fa-beb4-671530db9c26)
 
-1. **Gestão de Contratos:**
+**06 - Gestão de Contratos:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/92982fc4-9af7-42d6-ba22-3d3bfd3398ac)
 
-1. **Busca e Visualização de Jogadores:**
+**07 - Busca e Visualização de Jogadores:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f699b978-6c14-4c99-b828-a77b6630c206)
 
-1. **Notificações e Alertas:**
+**08 - Notificações e Alertas:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e9216d7d-0f85-46bd-a29d-af45f5ceba43)
 
-1. **Integração com Outros Sistemas:**
+**09 - Integração com Outros Sistemas:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f94d6836-4099-4db2-9bb9-653f15d027a2)
 
-1. **Suporte ao Cliente:**
+**10 - Suporte ao Cliente:**
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c91d1d08-0a79-4585-aa26-f4e8b9606948)
 
-1. **Segurança e Privacidade:**
-> > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
+**11 - Segurança e Privacidade:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
 
 **2 - Especificar as Interfaces dos Serviços**
 
