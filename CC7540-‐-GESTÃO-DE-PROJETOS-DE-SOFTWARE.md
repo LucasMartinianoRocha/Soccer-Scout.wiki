@@ -16,16 +16,18 @@ O projeto será estruturado e organizado através do Repositório da Equipe no G
 
 O Processo de Controle de Alterações será realizado através do cumprimento das etapas descritas abaixo, para cada mudança necessária.
 
-1. **Identificação da Mudança:** Toda mudança no projeto deve ser identificada e documentada. Isso pode ser feito por meio de um sistema de rastreamento de problemas ou uma ferramenta de gerenciamento de projetos.
-1. **Avaliação da Mudança:** A mudança deve ser avaliada para determinar seu impacto no projeto. Isso inclui considerar os requisitos, prazos, custos e recursos necessários para implementar a mudança.
-1. **Aprovação da Mudança:** A mudança deve ser aprovada por uma pessoa ou equipe responsável pelo projeto antes de ser implementada. Isso garante que apenas mudanças autorizadas sejam realizadas.
-1. **Implementação da Mudança:** Após a aprovação, a mudança deve ser implementada de acordo com os procedimentos e padrões estabelecidos pelo projeto.
-1. **Teste da Mudança:** Após a implementação, a mudança deve ser testada para garantir que não haja efeitos adversos no projeto.
-1. **Registro da Mudança:** Todas as mudanças devem ser registradas de forma clara e precisa, incluindo informações como a natureza da mudança, data de implementação e responsáveis pela mudança.
-1. **Comunicação da Mudança:** As mudanças implementadas devem ser comunicadas a todas as partes interessadas relevantes, como a equipe de desenvolvimento, gerência, usuários finais, etc.
+1. **Identificação da Mudança:** Toda mudança no projeto deve ser identificada e documentada. Isso será feito através deste repositório no GitHub.
+1. **Avaliação da Mudança:** A mudança será avaliada para determinar seu impacto no projeto. Isso inclui considerar os requisitos, prazos, custos e recursos necessários para implementar a mudança.
+1. **Aprovação da Mudança:** A mudança será pré-aprovada por um dos integrantes da equipe de desenvolvimento, mas a aprovação final será responsabilidade do Gerente do projeto, para garantir que apenas mudanças autorizadas sejam realizadas.
+1. **Implementação da Mudança:** Após a aprovação, a mudança será implementada de acordo com os procedimentos e padrões estabelecidos pelo projeto.
+1. **Teste da Mudança:** Após a implementação, a mudança será testada para garantir que não haja efeitos adversos no projeto.
+1. **Registro da Mudança:** Todas as mudanças serão registradas de forma clara e precisa, incluindo informações como a natureza da mudança, data de implementação e responsáveis pela mudança.
+1. **Comunicação da Mudança:** As mudanças implementadas serão comunicadas a todas as partes interessadas relevantes, como a equipe de desenvolvimento, gerência, usuários finais, etc.
 1. **Revisão e Ajuste:** Periodicamente, o processo de controle de alterações deve ser revisado para garantir sua eficácia e fazer ajustes conforme necessário para melhorar o processo.
 
 ### **4 - Processo de versionamento**
+
+No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 1.0.0) e o GitHub para controlar. Vamos desenvolver em _branches_, mantendo o principal (_master_ ou _main_) estável. Os commits terão descrições claras, e usaremos tags para marcar as versões estáveis. Vamos gerenciar as dependências, escrever notas de lançamento e automatizar a implantação. Além disso, o acesso ao repositório será controlado diretamente pelo Gerente do projeto (Lucas Rocha).
 
 # **Entrega 3.1 - Plano de Projeto - Escopo**
 
