@@ -33,18 +33,18 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 
 ### **1 - Descrever os requisitos do usuário usando o modelo de histórias**
 
-* **H01:** Como clube de futebol de baixa receita, eu quero uma ferramenta que me ajude a identificar e contratar atletas de qualidade a um custo acessível, H02: para que eu possa renovar meu elenco de forma eficiente.
+* **H01:** Como clube de futebol de baixa receita, eu quero uma ferramenta que me ajude a identificar e contratar atletas de qualidade a um custo acessível, para que eu possa renovar meu elenco de forma eficiente.
 * **H02:** Como treinador de futebol, eu quero uma ferramenta que me forneça informações detalhadas sobre os atletas disponíveis, incluindo estatísticas de desempenho, para que eu possa fazer escolhas assertivas ao montar o time.
 * **H03:** Como atleta de campeonatos inferiores, eu quero uma plataforma que me ajude a encontrar oportunidades de contrato em clubes maiores, para que eu possa progredir em minha carreira no futebol.
-* **H04:** Como agente de jogadores, eu quero uma ferramenta que me permita apresentar meus clientes a clubes em busca de talentos, para que eu possa ampliar as oportunidades de contrato para meus atletas.
-* **H05:** Como fã ou torcedor de futebol, eu quero uma ferramenta que me mantenha informado sobre as contratações e mudanças nos times, para que eu possa acompanhar e apoiar meu time de forma mais eficaz.
-* **H06:** Como patrocinador de um clube de futebol, eu quero uma ferramenta que me ajude a identificar os talentos em ascensão, para que eu possa considerar oportunidades de patrocínio que beneficiem tanto o atleta quanto o clube.
-* **H07:** Como equipe de scouting de um clube de futebol, eu quero uma ferramenta que me forneça análises detalhadas sobre os atletas potenciais, para que eu possa recomendar contratações que fortaleçam o time.
-* **H08:** Como diretoria de um clube de futebol, eu quero uma ferramenta que me ajude a gerenciar os contratos dos jogadores de forma eficiente, para que eu possa garantir a estabilidade e o desempenho do time.
-* **H09:** Como mídia especializada em futebol, eu quero uma ferramenta que me forneça informações atualizadas sobre os times e jogadores, para que eu possa produzir conteúdo relevante e informativo para meus leitores ou espectadores.
-* **H10:** Como outra equipe adversária, eu quero uma ferramenta que me ajude a monitorar as contratações e mudanças nos times concorrentes, para que eu possa me preparar melhor para os jogos contra esses times.
+* **H04:** Como equipe de scouting de um clube de futebol, eu quero uma ferramenta que me forneça análises detalhadas sobre os atletas potenciais, para que eu possa recomendar contratações que fortaleçam o time.
 
 ### **2 - Descrever os critérios de aceite das histórias**
+
+* **H01:** A ferramenta deve permitir ao clube de futebol encontrar e contatar atletas com base em critérios como posição, idade, estatísticas de desempenho e valor de mercado.
+* **H02:** A ferramenta deve apresentar informações detalhadas sobre os atletas, incluindo estatísticas de desempenho, histórico de lesões, perfil físico e preferências táticas.
+* **H03:** A plataforma deve permitir que atletas de campeonatos inferiores sejam cadastrados.
+* **H04:** A ferramenta deve gerar análises detalhadas sobre atletas potenciais, incluindo pontos fortes, áreas de melhoria, compatibilidade com o estilo de jogo da equipe e comparações com outros atletas.
+
 ### **3 - Definir o escopo inicial do projeto: backlog do produto: funcionalidades devidamente identificadas e priorizadas.**
 ### **4 - Colocar as informações no repositório do projeto e publicar o link.**
 
