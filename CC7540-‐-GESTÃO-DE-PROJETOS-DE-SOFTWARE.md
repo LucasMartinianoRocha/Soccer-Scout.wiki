@@ -46,6 +46,9 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 * **H04:** A ferramenta deve gerar análises detalhadas sobre atletas potenciais, incluindo pontos fortes, áreas de melhoria, compatibilidade com o estilo de jogo da equipe e comparações com outros atletas.
 
 ### **3 - Definir o escopo inicial do projeto: backlog do produto: funcionalidades devidamente identificadas e priorizadas.**
+
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/cae55a51-9740-4818-bafa-253fc5cf8c93)
+
 ### **4 - Colocar as informações no repositório do projeto e publicar o link.**
 
 # **Entrega 3.2 - Plano de Projeto: Estimativas**
