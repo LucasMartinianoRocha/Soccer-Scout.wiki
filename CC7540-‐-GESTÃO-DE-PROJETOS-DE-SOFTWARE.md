@@ -104,9 +104,12 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 * **Tipo de Manipulação:** Alta (3 PF)
 * **Estimativa de PNAs:** 4 + 4 + 5 + 3 = 16 PF
 
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1212b9a5-a1f8-4c10-91cf-81f5f7d426da)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1212b9a5-a1f8-4c10-91cf-81f5f7d426da)
 
 ### **2 - Calcule o valor dos PUCs usando o valor do DA=23**
+
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/d39888ac-5a9c-42b4-bf8a-5148e6f483d9)
+
 ### **3 - Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = 0,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.**
 ### **4 - Publique as estimativas na wiki do git e publique o link.**
 
