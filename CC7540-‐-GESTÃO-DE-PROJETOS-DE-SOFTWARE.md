@@ -47,7 +47,7 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 
 ### **3 - Definir o escopo inicial do projeto: backlog do produto: funcionalidades devidamente identificadas e priorizadas.**
 
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/b69b159c-6fd2-43a6-97b8-97258e01fb91)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/6ebf1af1-46f8-4eab-b27d-59b7fe735a1a)
 
 ### **4 - Colocar as informações no repositório do projeto e publicar o link.**
 
