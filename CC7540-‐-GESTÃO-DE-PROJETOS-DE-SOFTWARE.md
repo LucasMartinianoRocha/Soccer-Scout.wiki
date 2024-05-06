@@ -9,7 +9,22 @@
 
 ### **1 - Itens de configuração de software (atributos para identificação dos ICS)**
 ### **2 - Critérios de Organizaçao do Repositório do Projeto**
+
+O projeto será estruturado e organizado através do Repositório da Equipe no GitHub e será atualizado conforme as demandas.
+
 ### **3 - Processo de controle de alteraçoes**
+
+O Processo de Controle de Alterações será realizado através do cumprimento das etapas descritas abaixo, para cada mudança necessária.
+
+1. **Identificação da Mudança:** Toda mudança no projeto deve ser identificada e documentada. Isso pode ser feito por meio de um sistema de rastreamento de problemas ou uma ferramenta de gerenciamento de projetos.
+1. **Avaliação da Mudança:** A mudança deve ser avaliada para determinar seu impacto no projeto. Isso inclui considerar os requisitos, prazos, custos e recursos necessários para implementar a mudança.
+1. **Aprovação da Mudança:** A mudança deve ser aprovada por uma pessoa ou equipe responsável pelo projeto antes de ser implementada. Isso garante que apenas mudanças autorizadas sejam realizadas.
+1. **Implementação da Mudança:** Após a aprovação, a mudança deve ser implementada de acordo com os procedimentos e padrões estabelecidos pelo projeto.
+1. **Teste da Mudança:** Após a implementação, a mudança deve ser testada para garantir que não haja efeitos adversos no projeto.
+1. **Registro da Mudança:** Todas as mudanças devem ser registradas de forma clara e precisa, incluindo informações como a natureza da mudança, data de implementação e responsáveis pela mudança.
+1. **Comunicação da Mudança:** As mudanças implementadas devem ser comunicadas a todas as partes interessadas relevantes, como a equipe de desenvolvimento, gerência, usuários finais, etc.
+1. **Revisão e Ajuste:** Periodicamente, o processo de controle de alterações deve ser revisado para garantir sua eficácia e fazer ajustes conforme necessário para melhorar o processo.
+
 ### **4 - Processo de versionamento**
 
 # **Entrega 3.1 - Plano de Projeto - Escopo**
