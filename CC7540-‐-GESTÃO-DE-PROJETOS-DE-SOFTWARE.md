@@ -54,6 +54,74 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 # **Entrega 3.2 - Plano de Projeto: Estimativas**
 
 ### **1 - Estime os PNAs, analisando para cada caso de uso: tipo de interação, regras de negócio, entidades e tipo de manipulação.**
+
+**UC01 - Cadastrar Clube:**
+* **Tipo de Interação:** Entrada de dados (4 PF)
+* **Regras de Negócio:** Validação dos dados de cadastro (5 PF)
+* **Entidades:** Clube (5 PF)
+* **Tipo de Manipulação:** Alta (3 PF)
+* **Estimativa de PNAs:** 4 + 5 + 5 + 3 = 17 PF
+
+**UC02 - Cadastrar Atleta:**
+* **Tipo de Interação:** Entrada de dados (4 PF)
+* **Regras de Negócio:** Validação dos dados de cadastro (5 PF)
+* **Entidades:** Atleta (5 PF)
+* **Tipo de Manipulação:** Alta (3 PF)
+* **Estimativa de PNAs:** 4 + 5 + 5 + 3 = 17 PF
+
+**UC03 - Buscar Atletas:**
+* **Tipo de Interação:** Consulta (3 PF)
+* **Regras de Negócio:** Critérios de busca e apresentação dos resultados (4 PF)
+* **Entidades:** Atleta (5 PF)
+* **Tipo de Manipulação:** Média (2 PF)
+* **Estimativa de PNAs:** 3 + 4 + 5 + 2 = 14 PF
+
+**UC04 - Visualizar Perfil de Atleta:**
+* **Tipo de Interação:** Consulta (3 PF)
+* **Regras de Negócio:** Apresentação do perfil detalhado do atleta (3 PF)
+* **Entidades:** Atleta (5 PF)
+* **Tipo de Manipulação:** Baixa (1 PF)
+* **Estimativa de PNAs:** 3 + 3 + 5 + 1 = 12 PF
+
+**UC05 - Visualizar Atualizações em Tempo Real:**
+* **Tipo de Interação:** Consulta (3 PF)
+* **Regras de Negócio:** Apresentação das atualizações em tempo real (3 PF)
+* **Entidades:** Dados de atualizações (5 PF)
+* **Tipo de Manipulação:** Baixa (1 PF)
+* **Estimativa de PNAs:** 3 + 3 + 5 + 1 = 12 PF
+
+**UC06 - Gerar Análises de Atletas:**
+* **Tipo de Interação:** Processamento de dados (4 PF)
+* **Regras de Negócio:** Geração de análises detalhadas (4 PF)
+* **Entidades:** Atleta, análise (5 PF)
+* **Tipo de Manipulação:** Alta (3 PF)
+* **Estimativa de PNAs:** 4 + 4 + 5 + 3 = 16 PF
+
+**UC07 - Avaliar Atletas:**
+* **Tipo de Interação:** Entrada de dados (4 PF)
+* **Regras de Negócio:** Avaliação do desempenho dos atletas (4 PF)
+* **Entidades:** Atleta, avaliação (5 PF)
+* **Tipo de Manipulação:** Alta (3 PF)
+* **Estimativa de PNAs:** 4 + 4 + 5 + 3 = 16 PF
+
+<html>
+<body>
+<!--StartFragment-->
+Caso de Uso | Tipo de Interação | Regras de Negócio | Entidades | Tipo de Manipulação | Estimativa de PNAs
+-- | -- | -- | -- | -- | --
+Cadastrar Clube | 4 | 5 | 5 | 3 | 17
+Cadastrar Atleta | 4 | 5 | 5 | 3 | 17
+Buscar Atletas | 3 | 4 | 5 | 2 | 14
+Visualizar Perfil de Atleta | 3 | 3 | 5 | 1 | 12
+Visualizar Atualizações em Tempo Real | 3 | 3 | 5 | 1 | 12
+Gerar Análises de Atletas | 4 | 4 | 5 | 3 | 16
+Avaliar Atletas | 4 | 4 | 5 | 3 | 16
+Total | 25 | 28 | 35 | 16 | 104
+
+<!--EndFragment-->
+</body>
+</html>
+
 ### **2 - Calcule o valor dos PUCs usando o valor do DA=23**
 ### **3 - Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = 0,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.**
 ### **4 - Publique as estimativas na wiki do git e publique o link.**
