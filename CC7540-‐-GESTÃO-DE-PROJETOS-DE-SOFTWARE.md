@@ -56,53 +56,46 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 ### **1 - Estime os PNAs, analisando para cada caso de uso: tipo de interação, regras de negócio, entidades e tipo de manipulação.**
 
 **UC01 - Cadastrar Clube:**
-* **Tipo de Interação:** Entrada de dados (4 PF)
-* **Regras de Negócio:** Validação dos dados de cadastro (5 PF)
-* **Entidades:** Clube (5 PF)
-* **Tipo de Manipulação:** Alta (3 PF)
-* **Estimativa de PNAs:** 4 + 5 + 5 + 3 = 17 PF
+* **Tipo de Interação:** Entrada de dados
+* **Regras de Negócio:** Validação dos dados de cadastro 
+* **Entidades:** Clube
+* **Tipo de Manipulação:** Alta
 
 **UC02 - Cadastrar Atleta:**
-* **Tipo de Interação:** Entrada de dados (4 PF)
-* **Regras de Negócio:** Validação dos dados de cadastro (5 PF)
-* **Entidades:** Atleta (5 PF)
-* **Tipo de Manipulação:** Alta (3 PF)
-* **Estimativa de PNAs:** 4 + 5 + 5 + 3 = 17 PF
+* **Tipo de Interação:** Entrada de dados
+* **Regras de Negócio:** Validação dos dados de cadastro
+* **Entidades:** Atleta
+* **Tipo de Manipulação:** Alta
 
 **UC03 - Buscar Atletas:**
-* **Tipo de Interação:** Consulta (3 PF)
-* **Regras de Negócio:** Critérios de busca e apresentação dos resultados (4 PF)
-* **Entidades:** Atleta (5 PF)
-* **Tipo de Manipulação:** Média (2 PF)
-* **Estimativa de PNAs:** 3 + 4 + 5 + 2 = 14 PF
+* **Tipo de Interação:** Consulta
+* **Regras de Negócio:** Critérios de busca e apresentação dos resultados
+* **Entidades:** Atleta
+* **Tipo de Manipulação:** Média
 
 **UC04 - Visualizar Perfil de Atleta:**
-* **Tipo de Interação:** Consulta (3 PF)
-* **Regras de Negócio:** Apresentação do perfil detalhado do atleta (3 PF)
-* **Entidades:** Atleta (5 PF)
-* **Tipo de Manipulação:** Baixa (1 PF)
-* **Estimativa de PNAs:** 3 + 3 + 5 + 1 = 12 PF
+* **Tipo de Interação:** Consulta
+* **Regras de Negócio:** Apresentação do perfil detalhado do atleta
+* **Entidades:** Atleta
+* **Tipo de Manipulação:** Baixa
 
 **UC05 - Visualizar Atualizações em Tempo Real:**
-* **Tipo de Interação:** Consulta (3 PF)
-* **Regras de Negócio:** Apresentação das atualizações em tempo real (3 PF)
-* **Entidades:** Dados de atualizações (5 PF)
-* **Tipo de Manipulação:** Baixa (1 PF)
-* **Estimativa de PNAs:** 3 + 3 + 5 + 1 = 12 PF
+* **Tipo de Interação:** Consulta
+* **Regras de Negócio:** Apresentação das atualizações em tempo real
+* **Entidades:** Dados de atualizações
+* **Tipo de Manipulação:** Baixa
 
 **UC06 - Gerar Análises de Atletas:**
-* **Tipo de Interação:** Processamento de dados (4 PF)
-* **Regras de Negócio:** Geração de análises detalhadas (4 PF)
-* **Entidades:** Atleta, análise (5 PF)
-* **Tipo de Manipulação:** Alta (3 PF)
-* **Estimativa de PNAs:** 4 + 4 + 5 + 3 = 16 PF
+* **Tipo de Interação:** Processamento de dados
+* **Regras de Negócio:** Geração de análises detalhadas
+* **Entidades:** Atleta, análise
+* **Tipo de Manipulação:** Alta
 
 **UC07 - Avaliar Atletas:**
-* **Tipo de Interação:** Entrada de dados (4 PF)
-* **Regras de Negócio:** Avaliação do desempenho dos atletas (4 PF)
-* **Entidades:** Atleta, avaliação (5 PF)
-* **Tipo de Manipulação:** Alta (3 PF)
-* **Estimativa de PNAs:** 4 + 4 + 5 + 3 = 16 PF
+* **Tipo de Interação:** Entrada de dados
+* **Regras de Negócio:** Avaliação do desempenho dos atletas
+* **Entidades:** Atleta, avaliação
+* **Tipo de Manipulação:** Alta
 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1212b9a5-a1f8-4c10-91cf-81f5f7d426da)
 
