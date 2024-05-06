@@ -104,23 +104,7 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 * **Tipo de Manipulação:** Alta (3 PF)
 * **Estimativa de PNAs:** 4 + 4 + 5 + 3 = 16 PF
 
-<html>
-<body>
-<!--StartFragment-->
-Caso de Uso | Tipo de Interação | Regras de Negócio | Entidades | Tipo de Manipulação | Estimativa de PNAs
--- | -- | -- | -- | -- | --
-Cadastrar Clube | 4 | 5 | 5 | 3 | 17
-Cadastrar Atleta | 4 | 5 | 5 | 3 | 17
-Buscar Atletas | 3 | 4 | 5 | 2 | 14
-Visualizar Perfil de Atleta | 3 | 3 | 5 | 1 | 12
-Visualizar Atualizações em Tempo Real | 3 | 3 | 5 | 1 | 12
-Gerar Análises de Atletas | 4 | 4 | 5 | 3 | 16
-Avaliar Atletas | 4 | 4 | 5 | 3 | 16
-Total | 25 | 28 | 35 | 16 | 104
-
-<!--EndFragment-->
-</body>
-</html>
+![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1212b9a5-a1f8-4c10-91cf-81f5f7d426da)
 
 ### **2 - Calcule o valor dos PUCs usando o valor do DA=23**
 ### **3 - Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = 0,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.**
