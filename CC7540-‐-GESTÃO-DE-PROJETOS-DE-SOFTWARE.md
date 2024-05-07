@@ -119,6 +119,9 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 # **Tarefa 3.3 - Plano de Projeto: identificar Riscos**
 
 ### **1 - Elaborar a lista de riscos do seu projeto considerando: 3 riscos de pessoas, 3 riscos de projeto e 3 riscos de tecnologia.**
+
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/698a6084-9807-40a7-87ba-7225eae402ae)
+
 ### **2 - Analisar os riscos usando os critérios de probabilidade e impacto; e gerar a lista de riscos prioprizados.**
 ### **3 - Definir ações de mitigação e de contigência de acordo com a lista de riscos priorizados.**
 ### **4 - Monitorar os riscos: associar os riscos às fases de ciclo da orientação a serviços.**
