@@ -101,7 +101,7 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 
 ### **2 - Calcule o valor dos PUCs usando o valor do DA=23**
 
-> !![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c989df64-a34e-4371-b942-94692b849b0c)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c989df64-a34e-4371-b942-94692b849b0c)
 
 ### **3 - Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = 0,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.**
 
