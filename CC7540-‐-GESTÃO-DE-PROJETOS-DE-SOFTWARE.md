@@ -133,6 +133,27 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1589bab0-10ec-4b5e-908a-10c15a12b8c5)
 
 ### **4 - Monitorar os riscos: associar os riscos às fases de ciclo da orientação a serviços.**
+
+**Fase 1 - Modelagem:**
+
+* **Risco de falta de capacitação da equipe:** Pode impactar a qualidade e a precisão da modelagem, resultando em modelos inadequados ou incompletos.
+* **Risco de conflitos de interesse entre os stakeholders:** Pode dificultar a definição de requisitos claros e consensuais para a modelagem.
+
+**Fase 2 - Análise:**
+
+* **Risco de escopo mal definido:** Pode levar a análises incompletas ou imprecisas, resultando em soluções que não atendem às necessidades reais.
+* **Risco de falta de comunicação eficaz:** Pode resultar em mal-entendidos sobre os requisitos e objetivos da análise.
+
+**Fase 3 - Design:**
+
+* **Risco de orçamento insuficiente:** Pode limitar a capacidade de realizar um design abrangente e eficaz, levando a soluções subdimensionadas ou inadequadas.
+* **Risco de indisponibilidade devido à obsolescência sistêmica:** Pode resultar em escolhas de design que dependem de tecnologias ou componentes que se tornarão obsoletos rapidamente.
+
+**Fase 4 - Gerenciamento:**
+
+* **Risco de rotatividade da equipe:** Pode afetar a continuidade e a qualidade do gerenciamento do projeto, especialmente se membros-chave da equipe saírem.
+* **Risco de falhas na integração de sistemas:** Pode resultar em dificuldades na implantação e operação do sistema, caso as integrações não sejam bem-sucedidas.
+
 ### **5 - Publicar as informações na WIKI do seu projeto. **
 
 # **Tarefa 3.4 - Plano de Projeto: Cronograma Orçamento e Quadro Kanban**
