@@ -97,7 +97,7 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 * **Entidades:** Atleta, avaliação
 * **Tipo de Manipulação:** Alta
 
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/1212b9a5-a1f8-4c10-91cf-81f5f7d426da)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e99ae97c-bdec-48da-ac4e-c7d49ba186a8)
 
 ### **2 - Calcule o valor dos PUCs usando o valor do DA=23**
 
