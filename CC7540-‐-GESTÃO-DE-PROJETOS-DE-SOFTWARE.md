@@ -123,6 +123,9 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/698a6084-9807-40a7-87ba-7225eae402ae)
 
 ### **2 - Analisar os riscos usando os critérios de probabilidade e impacto; e gerar a lista de riscos prioprizados.**
+
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/079aef1c-f6c2-4660-9114-0d78e763086c)
+
 ### **3 - Definir ações de mitigação e de contigência de acordo com a lista de riscos priorizados.**
 ### **4 - Monitorar os riscos: associar os riscos às fases de ciclo da orientação a serviços.**
 ### **5 - Publicar as informações na WIKI do seu projeto. **
