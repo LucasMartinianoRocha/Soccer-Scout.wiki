@@ -160,6 +160,9 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 
 ### **1 - Elaborar o Cronograma do Projeto, considerar 09/03 como a data de início do projeto. (Usar a ferramenta Project Libre ou MsProject da Microsoft)**
 ### **2 - Determinar o Orçamento do Projeto, levando en consideração os cálculos do PUC: Custo. (Apresentar junto com o cronograma)**
+
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68eda450-3912-41f6-a2fd-22078ece0d37)
+
 ### **3 - Elaborar o quadro Kanban com as tarefas para implementar a primeira sprint. (Usar o Trello ou ferramenta adequada para elaborar Quadro Kanban)**
 ### **4 - Publicar no Github**
 
