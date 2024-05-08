@@ -164,6 +164,9 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68eda450-3912-41f6-a2fd-22078ece0d37)
 
 ### **3 - Elaborar o quadro Kanban com as tarefas para implementar a primeira sprint. (Usar o Trello ou ferramenta adequada para elaborar Quadro Kanban)**
+
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/ec4e0216-20a1-408a-83d9-a974a73a052f)
+
 ### **4 - Publicar no Github**
 
 # **Entrega 4 - Relatório de Monitoramento e Controle do Projeto**
