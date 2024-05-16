@@ -388,9 +388,24 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **1 - Escolha um dos serviços do seu projeto.**
 
+**Autenticação de Usuário**
 
 ### **2 - Defina 3 métricas para garantir o funcioamento do seu serviço**
+
+**Taxa de Sucesso da Autenticação:** Essa métrica mede a proporção de tentativas de autenticação bem-sucedidas em relação ao total de tentativas. Uma taxa de sucesso alta indica que o sistema está funcionando corretamente e os usuários estão conseguindo se autenticar sem problemas.
+
+**Tempo Médio de Autenticação:** Essa métrica avalia quanto tempo, em média, um usuário leva para se autenticar no sistema. Um tempo de autenticação baixo é desejável, pois indica que o processo é rápido e eficiente.
+
+**Número de Tentativas de Autenticação Mal-sucedidas:** Esse indicador mostra quantas vezes os usuários tentaram se autenticar sem sucesso. Um aumento repentino nesse número pode indicar problemas, como ataques de força bruta ou falhas no sistema de autenticação.
+
 ### **3 - Para cada métrica definida especifique um tipo de alerta para a equipe de DEVOPS.**
+
+**Taxa de Sucesso da Autenticação:**  A equipe de DEVDevOps deve ser notificada sempre que taxa de sucesso da autenticação cair abaixo de **95%**.
+
+**Tempo Médio de Autenticação:** A equipe de DevOps deve ser notificada para investigar possíveis gargalos no sistema sempre que o tempo médio de autenticação ultrapassar limite de **2 segundos**.
+
+**Número de Tentativas de Autenticação Mal-sucedidas:** 
+
 ### **4 - Para cada métrica e levando em cosiderações os alertas definidos especifique uma possível incidência.**
 ### **5 - Para cada incidente especificado determine possíveis ações corretivas.**
 ### **6 - Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço**
