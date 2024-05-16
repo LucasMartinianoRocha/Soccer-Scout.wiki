@@ -383,3 +383,14 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 ### **4 - Elaborar os diagramas UML (Classe) dos serviços**
 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e89301e6-b3b3-4143-a2fa-4c69b2c89256)
+
+## **Entrega 5 - Engenharia de Software Orientado a Serviço - Fase de Gerenciamento**
+
+### **1 - Escolha um dos serviços do seu projeto.**
+
+
+### **2 - Defina 3 métricas para garantir o funcioamento do seu serviço**
+### **3 - Para cada métrica definida especifique um tipo de alerta para a equipe de DEVOPS.**
+### **4 - Para cada métrica e levando em cosiderações os alertas definidos especifique uma possível incidência.**
+### **5 - Para cada incidente especificado determine possíveis ações corretivas.**
+### **6 - Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço**
