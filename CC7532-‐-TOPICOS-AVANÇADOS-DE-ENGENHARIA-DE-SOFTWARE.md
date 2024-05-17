@@ -393,25 +393,25 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 ### **2 - Defina 3 métricas para garantir o funcionamento do seu serviço**
 
 **Métrica 01** 
-**Nome:** Percentual de tempo disponível no dia
-**Frequência:** Diário
-**V1:**Tempo de Atividade Diário
-**V2:**Tempo Total Diário 
-**Fórmula:** ((V1/V2)*100)
+* **Nome:** Percentual de tempo disponível no dia
+* **Frequência:** Diário
+* **V1:**Tempo de Atividade Diário
+* **V2:**Tempo Total Diário 
+* **Fórmula:** ((V1/V2)*100)
 
 **Métrica 02** 
-**Nome:** Tempo médio de resposta
-**Frequência:** Diário
-**V1:** Somatória do tempo de resposta registrado para cada solicitação processada pelo sistema no dia
-**V2:** Número total de solicitações processadas no sistema no dia
-**Fórmula:** V1/V2
+* **Nome:** Tempo médio de resposta
+* **Frequência:** Diário
+* **V1:** Somatória do tempo de resposta registrado para cada solicitação processada pelo sistema no dia
+* **V2:** Número total de solicitações processadas no sistema no dia
+* **Fórmula:** V1/V2
 
 **Métrica 03** 
-**Nome:** Porcentagem de uso da CPU
-**Frequência:** Diário
-**V1:** Tempo de CPU usado pelo serviço no dia
-**V2:** Tempo total disponível da CPU no dia
-**Fórmula:** ((V1/V2)*100)
+* **Nome:** Porcentagem de uso da CPU
+* **Frequência:** Diário
+* **V1:** Tempo de CPU usado pelo serviço no dia
+* **V2:** Tempo total disponível da CPU no dia
+* **Fórmula:** ((V1/V2)*100)
 
 
 ### **3 - Para cada métrica definida especifique um tipo de alerta para a equipe de DEVOPS.**
@@ -440,3 +440,10 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **6 - Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço**
 
+**Taxa de Adoção de Serviços:** Mede a proporção de usuários ou clientes que estão utilizando ativamente os serviços oferecidos pelo projeto. Uma alta taxa de adoção indica que os serviços são valorizados e considerados úteis pelos usuários.
+
+**Satisfação do Usuário:** Avalia o nível de satisfação dos usuários com os serviços fornecidos pelo projeto. Pode ser medido por meio de pesquisas de satisfação, feedback direto dos usuários ou análise de comentários e avaliações.
+
+**Taxa de Retenção de Clientes:** Indica a proporção de clientes que continuam utilizando os serviços ao longo do tempo. Uma alta taxa de retenção sugere que os serviços são eficazes e atendem às necessidades dos clientes de forma consistente.
+
+**ROI (Retorno sobre Investimento):** Calcula o retorno financeiro gerado pelo projeto em relação ao investimento inicial. O ROI é uma métrica crítica para avaliar a eficácia e a viabilidade financeira do projeto orientado a serviço.
