@@ -354,7 +354,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **05 - Análise de Desempenho:**
 * **Política:** A análise de desempenho deve considerar diversos aspectos do jogo e do jogador para gerar insights úteis.
-* **SLA:** O serviço de análise de desempenho deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 10 segundos.
+* **SLA:** O serviço de análise de desempenho deve estar disponível todos os dias (24x7), com um tempo de resposta máximo de 10 segundos.
 
 **06 - Gestão de Contratos:**
 * **Política:** A gestão de contratos deve manter um histórico detalhado dos contratos dos jogadores.
