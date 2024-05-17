@@ -395,8 +395,8 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 **Métrica 01** 
 * **Nome:** Percentual de tempo disponível no dia
 * **Frequência:** Diário
-* **V1:**Tempo de Atividade Diário
-* **V2:**Tempo Total Diário 
+* **V1:** Tempo de Atividade Diário
+* **V2:** Tempo Total Diário 
 * **Fórmula:** ((V1/V2)*100)
 
 **Métrica 02** 
@@ -440,10 +440,10 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **6 - Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço**
 
-**Taxa de Adoção de Serviços:** Mede a proporção de usuários ou clientes que estão utilizando ativamente os serviços oferecidos pelo projeto. Uma alta taxa de adoção indica que os serviços são valorizados e considerados úteis pelos usuários.
+**Número de Clientes Atendidos:** Mede quantos times de futebol estão utilizando o sistema. Um aumento constante nesse número pode indicar uma crescente aceitação e sucesso do projeto.
 
-**Satisfação do Usuário:** Avalia o nível de satisfação dos usuários com os serviços fornecidos pelo projeto. Pode ser medido por meio de pesquisas de satisfação, feedback direto dos usuários ou análise de comentários e avaliações.
+**Avaliação Média de Desempenho dos Jogadores:** Por meio de análises automatizadas, essa métrica mede a acurácia da avaliação de desempenho dos jogadores feita pelo sistema. Quanto mais alta a média de acurácia, melhor qualidade do sistema.
 
-**Taxa de Retenção de Clientes:** Indica a proporção de clientes que continuam utilizando os serviços ao longo do tempo. Uma alta taxa de retenção sugere que os serviços são eficazes e atendem às necessidades dos clientes de forma consistente.
+**Taxa de Renovação de Contratos:** Avalia quantos times de futebol renovam seus contratos de assinatura do sistema. Uma alta taxa de renovação indica satisfação contínua e confiança no sistema.
 
-**ROI (Retorno sobre Investimento):** Calcula o retorno financeiro gerado pelo projeto em relação ao investimento inicial. O ROI é uma métrica crítica para avaliar a eficácia e a viabilidade financeira do projeto orientado a serviço.
+**Tempo Médio para Gerar Relatórios de Desempenho:** Mede o tempo médio que o sistema leva para gerar os relatórios de desempenho dos jogadores. Uma redução nesse tempo pode indicar melhorias na eficiência e na usabilidade do sistema.
