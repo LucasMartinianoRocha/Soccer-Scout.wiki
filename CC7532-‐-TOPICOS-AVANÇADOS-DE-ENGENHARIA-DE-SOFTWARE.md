@@ -354,7 +354,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 **05 - Análise de Desempenho:**
 * **Política:** A análise de desempenho deve considerar diversos aspectos do jogo e do jogador para gerar insights úteis.
-* **SLA:** O serviço de análise de desempenho deve estar disponível todos os dias (24x7), com um tempo de resposta máximo de 10 segundos.
+* **SLA:** O serviço de análise de desempenho deve estar disponível todos os dias (24x7), com um tempo de resposta médio de 10 segundos e deve consumir no máximo 90% dos recursos da CPU.
 
 **06 - Gestão de Contratos:**
 * **Política:** A gestão de contratos deve manter um histórico detalhado dos contratos dos jogadores.
@@ -388,24 +388,55 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **1 - Escolha um dos serviços do seu projeto.**
 
-**Serviço:** Autenticação de Usuário
+**Serviço:** Análise de Desempenho
 
 ### **2 - Defina 3 métricas para garantir o funcionamento do seu serviço**
 
-**Taxa de Sucesso da Autenticação do dia:** Essa métrica mede a proporção de tentativas de autenticação bem-sucedidas em relação ao total de tentativas. Uma taxa de sucesso alta indica que o sistema está funcionando corretamente e os usuários estão conseguindo se autenticar sem problemas.
+**Métrica 01** 
+**Nome:** Percentual de tempo disponível no dia
+**Frequência:** Diário
+**V1:**Tempo de Atividade Diário
+**V2:**Tempo Total Diário 
+**Fórmula:** ((V1/V2)*100)
 
-**Tempo Médio de Autenticação:** Essa métrica avalia quanto tempo, em média, um usuário leva para se autenticar no sistema. Um tempo de autenticação baixo é desejável, pois indica que o processo é rápido e eficiente.
+**Métrica 02** 
+**Nome:** Tempo médio de resposta
+**Frequência:** Diário
+**V1:** Somatória do tempo de resposta registrado para cada solicitação processada pelo sistema no dia
+**V2:** Número total de solicitações processadas no sistema no dia
+**Fórmula:** V1/V2
 
-**Número de Tentativas de Autenticação Mal-sucedidas:** Esse indicador mostra quantas vezes os usuários tentaram se autenticar sem sucesso. Um aumento repentino nesse número pode indicar problemas, como ataques de força bruta ou falhas no sistema de autenticação.
+**Métrica 03** 
+**Nome:** Porcentagem de uso da CPU
+**Frequência:** Diário
+**V1:** Tempo de CPU usado pelo serviço no dia
+**V2:** Tempo total disponível da CPU no dia
+**Fórmula:** ((V1/V2)*100)
+
 
 ### **3 - Para cada métrica definida especifique um tipo de alerta para a equipe de DEVOPS.**
 
-**Taxa de Sucesso da Autenticação:**  A equipe de DEVDevOps deve ser notificada sempre que taxa de sucesso da autenticação cair abaixo de **95%**.
+**Percentual de tempo disponível no dia:** Percentual de tempo disponível do dia abaixo de 99,99%.
 
-**Tempo Médio de Autenticação:** A equipe de DevOps deve ser notificada para investigar possíveis gargalos no sistema sempre que o tempo médio de autenticação ultrapassar limite de **2 segundos**.
+**Tempo médio de resposta:** Tempo médio de resposta diário acima 10 segundos.
 
-**Número de Tentativas de Autenticação Mal-sucedidas:** 
+**Porcentagem de uso da CPU:** Consumo dos recursos da CPU acima de 90% no dia.
 
 ### **4 - Para cada métrica e levando em cosiderações os alertas definidos especifique uma possível incidência.**
+
+**Percentual de tempo disponível no dia:** Durante uma atualização de sistema não planejada, ocorre uma interrupção nos serviços, resultando em uma queda na disponibilidade do sistema para 98,55%, abaixo do limiar crítico de 99,99%.
+
+**Tempo médio de resposta:** Durante um pico de tráfego inesperado, o sistema começa a experimentar lentidão e atrasos nas respostas às solicitações. Isso faz com que o tempo médio de resposta aumente gradualmente ao longo do dia, ultrapassando o limiar crítico de 10 segundos.
+
+**Porcentagem de uso da CPU:** Um novo recurso é implantado no sistema sem otimização adequada, resultando em um aumento significativo na utilização da CPU. Isso faz com que a porcentagem de uso da CPU atinja 95%, ultrapassando o limiar crítico de 90%.
+
 ### **5 - Para cada incidente especificado determine possíveis ações corretivas.**
+
+**Percentual de tempo disponível no dia:** Ao identificar o problema, a equipe de DevOps deve analisar junto a equipe de gestão de mudanças qual for a causa raiz que causou a indisponibilidade e identificar em qual parte do processo houve falha, após isso deverá implantar uma solução para evitar que o mesmo cenário se repita no futuro.
+
+**Tempo médio de resposta:** Como ação de contingência, a equipe de soluções deverá otimizar os recursos de infraestrutura, adicionando servidores para suportar um cenário de alto tráfego de utilização do sistema, após isso, a equipe de gestão de problemas, deverá estudar a causa raiz que causou o pico de tráfego, e implementar um processo que adicione automaticamente mais servidores em cenários semelhantes no futuro.
+
+**Porcentagem de uso da CPU:** O time de Gestão de Incidentes deverá realizar o rollback do recurso implantado e após isso, o time de Gestão de Problemas deve analisar junto ao time de planejamento e posteriormente com o time de homologação, para entender por qual motivo o novo recurso implantado não continha os níveis necessários de otimização e após isso, deverá realizar um workshop para aculturar os times de planejamento e homologação, a testarem cenários como estes nas próximas implementações. Além disso, deve ser implantado um processo continuo de revisão de cenários de teste/homologação.
+
 ### **6 - Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço**
+
