@@ -388,11 +388,11 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **1 - Escolha um dos serviços do seu projeto.**
 
-**Autenticação de Usuário**
+**Serviço:** Autenticação de Usuário
 
-### **2 - Defina 3 métricas para garantir o funcioamento do seu serviço**
+### **2 - Defina 3 métricas para garantir o funcionamento do seu serviço**
 
-**Taxa de Sucesso da Autenticação:** Essa métrica mede a proporção de tentativas de autenticação bem-sucedidas em relação ao total de tentativas. Uma taxa de sucesso alta indica que o sistema está funcionando corretamente e os usuários estão conseguindo se autenticar sem problemas.
+**Taxa de Sucesso da Autenticação do dia:** Essa métrica mede a proporção de tentativas de autenticação bem-sucedidas em relação ao total de tentativas. Uma taxa de sucesso alta indica que o sistema está funcionando corretamente e os usuários estão conseguindo se autenticar sem problemas.
 
 **Tempo Médio de Autenticação:** Essa métrica avalia quanto tempo, em média, um usuário leva para se autenticar no sistema. Um tempo de autenticação baixo é desejável, pois indica que o processo é rápido e eficiente.
 
