@@ -266,38 +266,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **1 - Especificar os Esquemas de Mensagens dos serviços**
 
-**01 - Autenticação de Usuário:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7814ae0c-cdbc-440e-ab10-3ef3a84ba08e)
-
-**02 - Cadastro de Jogadores:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/412d2fa3-fc48-4b59-8351-0e4a389bae5e)
-
-**03 - Atualização de Perfil:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/72fbdc9c-8a8c-4c6c-b02a-2bc3c292c3b2)
-
-**04 - Registro de Estatísticas:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/42969511-e056-482d-8d6f-bfa0cacce3f7)
-
-**05 - Análise de Desempenho:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7e74d7c7-9ae3-46fa-beb4-671530db9c26)
-
-**06 - Gestão de Contratos:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/92982fc4-9af7-42d6-ba22-3d3bfd3398ac)
-
-**07 - Busca e Visualização de Jogadores:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f699b978-6c14-4c99-b828-a77b6630c206)
-
-**08 - Notificações e Alertas:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e9216d7d-0f85-46bd-a29d-af45f5ceba43)
-
-**09 - Integração com Outros Sistemas:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/f94d6836-4099-4db2-9bb9-653f15d027a2)
-
-**10 - Suporte ao Cliente:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c91d1d08-0a79-4585-aa26-f4e8b9606948)
-
-**11 - Segurança e Privacidade:**
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/68441203-90a6-4a3a-9f16-84893f85c397)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/fbfe4135-d549-419f-831d-7da6b68e7507)
 
 ### **2 - Especificar as Interfaces dos Serviços**
 
