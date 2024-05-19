@@ -266,7 +266,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **1 - Especificar os Esquemas de Mensagens dos serviços**
 
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/fbfe4135-d549-419f-831d-7da6b68e7507)
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/34e8d220-e620-47d6-a8b2-c18b50cc4336)
 
 ### **2 - Especificar as Interfaces dos Serviços**
 
