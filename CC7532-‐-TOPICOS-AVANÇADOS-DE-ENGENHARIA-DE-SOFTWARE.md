@@ -284,7 +284,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * O serviço de atualização de perfil deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
 
 **04 - Registro de Estatísticas:**
-* O serviço de registro de estatísticas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+* O serviço de registro de estatísticas deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 5 segundos.
 
 **05 - Análise de Desempenho:**
 * O serviço de análise de desempenho deve estar disponível todos os dias (24x7), com um tempo de resposta médio de 10 segundos e deve consumir no máximo 90% dos recursos da CPU.
@@ -293,13 +293,13 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * O serviço de gestão de contratos deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
 
 **07 - Busca e Visualização de Jogadores:**
-* O serviço de busca e visualização de jogadores deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+* O serviço de busca e visualização de jogadores deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 5 segundos.
 
 **08 - Notificações e Alertas:**
-* O serviço de notificações e alertas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+* O serviço de notificações e alertas deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 5 segundos.
 
 **09 - Integração com Outros Sistemas:**
-* O serviço de integração com outros sistemas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 10 segundos.
+* O serviço de integração com outros sistemas deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 10 segundos.
 
 **10 - Suporte ao Cliente:**
 * O serviço de suporte ao cliente deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 minutos para problemas críticos e 1 hora para dúvidas gerais.
