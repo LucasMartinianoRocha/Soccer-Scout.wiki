@@ -327,7 +327,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 * O serviço de busca e visualização de jogadores deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
 
 **08 - Notificações e Alertas:**
-* *O serviço de notificações e alertas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
+* O serviço de notificações e alertas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
 
 **09 - Integração com Outros Sistemas:**
 * O serviço de integração com outros sistemas deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 10 segundos.
