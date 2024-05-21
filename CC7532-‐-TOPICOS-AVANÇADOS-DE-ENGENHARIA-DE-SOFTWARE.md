@@ -275,7 +275,7 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 ### **3 - Especificar as Políticas e SLA's das Operações dos Serviços**
 
 **01 - Autenticação de Usuário:**
-* O serviço de autenticação deve estar disponível 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 1 segundo.
+* O usuário deve poder se autenticar no sistema 24 horas por dia, 7 dias por semana, com um tempo de resposta máximo de 1 segundo.
 
 **02 - Cadastro de Jogadores:**
 * O serviço de cadastro de jogadores deve estar disponível durante o horário comercial, com um tempo de resposta máximo de 5 segundos.
