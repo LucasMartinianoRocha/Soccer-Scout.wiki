@@ -309,7 +309,38 @@ O sistema deve possuir um sistema robusto de gestão de acessos, permitindo que 
 
 ### **4 - Elaborar os diagramas UML (Classe) dos serviços**
 
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/e89301e6-b3b3-4143-a2fa-4c69b2c89256)
+**01 - Autenticação de Usuário:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/3bc63fb0-d98d-470f-9a98-de409580232d)
+
+**02 - Cadastro de Jogadores:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7dc89659-2f31-4856-bb1e-0ca9dc63414a)
+
+**03 - Atualização de Perfil:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/2465828f-9888-4f1b-8343-25978387d419)
+
+**04 - Registro de Estatísticas:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/7f2947b0-35a5-4883-8f2c-2c038ce5cb61)
+
+**05 - Análise de Desempenho:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/4f4de3c0-3cc3-4607-a2be-ff584584ee41)
+
+**06 - Gestão de Contratos:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/35c4204b-a485-4875-b646-c945a7256d9f)
+
+**07 - Busca e Visualização de Jogadores:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/b9c3b0fc-1e0c-40a3-ac0b-1c01a875a082)
+
+**08 - Notificações e Alertas:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/51bc348d-5fb8-4187-99f0-da5b7898b1a2)
+
+**09 - Integração com Outros Sistemas:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/60128246-767e-4431-9fbf-c2b16200cc74)
+
+**10 - Suporte ao Cliente:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/18481fa9-6cc2-49be-9435-d84f163a6bbe)
+
+**11 - Segurança e Privacidade:**
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/9404c1cf-4630-4be6-8efc-092d4dd82184)
 
 ## **Entrega 5 - Engenharia de Software Orientado a Serviço - Fase de Gerenciamento**
 
