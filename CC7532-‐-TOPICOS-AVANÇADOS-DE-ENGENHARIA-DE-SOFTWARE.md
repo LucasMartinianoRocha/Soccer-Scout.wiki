@@ -48,6 +48,8 @@
 
 ### **4 - A partir do modelo de processo To Be elabore o diagrama de casos de uso.**
 
+> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/6c41ef61-d954-4d16-afdf-dba7b8b63d5f)
+
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0fb7d182-e317-4983-bde0-1505b39634c4)
 
 
