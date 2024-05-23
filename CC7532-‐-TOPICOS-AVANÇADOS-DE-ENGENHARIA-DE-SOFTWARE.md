@@ -48,10 +48,7 @@
 
 ### **4 - A partir do modelo de processo To Be elabore o diagrama de casos de uso.**
 
-> ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/6c41ef61-d954-4d16-afdf-dba7b8b63d5f)
-
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/0fb7d182-e317-4983-bde0-1505b39634c4)
-
 
 ### **5 - Especifique os casos de uso, mantendo a consistência entre a sequência das atividades do modelo TO BE e a descrição dos fluxos dos casos de uso.**
 
