@@ -168,14 +168,3 @@ No projeto, vamos usar o _Semantic Versioning_ com três números (por exemplo, 
 > ![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/ec4e0216-20a1-408a-83d9-a974a73a052f)
 
 ### **4 - Publicar no Github**
-
-# **Entrega 4 - Relatório de Monitoramento e Controle do Projeto**
-
-### **1 - Elaborar o relatório de monitoramento e controle do seu projeto até a data de hoje: 04/05.**
-### **2 - O relatório deverá levar em consideração a análise das variáveis discutidas em sala de aula.**
-### **3 - Postar o relatório no moodle como documento word ou pdf.**
-
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/330a5a1a-743c-438e-a554-bc2acba73a07)
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/c8e73eb3-7932-447c-89bb-17fb2cb8c867)
-![image](https://github.com/LucasMartinianoRocha/Soccer-Scout/assets/79175628/a447ba56-3b66-4b36-9551-fbb5d472d42a)
-
